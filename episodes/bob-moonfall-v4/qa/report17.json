@@ -1,0 +1,3724 @@
+{
+  "seed": 17,
+  "N": 966,
+  "events": [
+    {
+      "t": 24,
+      "i": 1,
+      "clip": "Triad",
+      "rank": 1,
+      "power": 1240,
+      "j": 0,
+      "combo": false,
+      "dist": 7.981437767575059,
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 28,
+      "i": 3,
+      "clip": "Tricut",
+      "rank": 1,
+      "power": 1652,
+      "j": 0,
+      "combo": true,
+      "dist": 2.8054318104322933,
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 31,
+      "i": 2,
+      "clip": "Barrage",
+      "rank": 1,
+      "power": 1180,
+      "j": 0,
+      "combo": false,
+      "dist": 6.648998810111987,
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 33,
+      "i": 3,
+      "clip": "Tricut",
+      "rank": 1,
+      "power": 1982,
+      "j": 1,
+      "combo": true,
+      "dist": 3.0860062270449973,
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 34,
+      "i": 1,
+      "clip": "Triad",
+      "rank": 1,
+      "power": 1510,
+      "j": 1,
+      "combo": false,
+      "dist": 7.529830582612569,
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 36,
+      "i": 0,
+      "clip": "Triad",
+      "rank": 1,
+      "power": 2148,
+      "j": 0,
+      "combo": true,
+      "dist": 3.19113631579116,
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 40,
+      "i": 2,
+      "clip": "Barrage",
+      "rank": 1,
+      "power": 1630,
+      "j": 1,
+      "combo": false,
+      "dist": 6.648998810111987,
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 44,
+      "i": 3,
+      "clip": "Tricut",
+      "rank": 1,
+      "power": 2443,
+      "j": 2,
+      "combo": true,
+      "dist": 3.1306546911984174,
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 49,
+      "i": 1,
+      "clip": "Triad",
+      "rank": 1,
+      "power": 2720,
+      "j": 2,
+      "combo": false,
+      "dist": 7.529830582612569,
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 53,
+      "i": 2,
+      "clip": "Barrage",
+      "rank": 1,
+      "power": 3009,
+      "j": 2,
+      "combo": true,
+      "dist": 6.648998810111987,
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 91,
+      "i": 3,
+      "clip": "Hunt",
+      "rank": 2,
+      "power": 2670,
+      "j": 0,
+      "combo": false,
+      "dist": 4.241417116331559,
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 100,
+      "i": 3,
+      "clip": "Hunt",
+      "rank": 2,
+      "power": 2780,
+      "j": 1,
+      "combo": false,
+      "dist": 4.792605233651187,
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 108,
+      "i": 0,
+      "clip": "Vault",
+      "rank": 2,
+      "power": 11240,
+      "j": 0,
+      "combo": false,
+      "dist": 3.228058810149276,
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 108,
+      "i": 2,
+      "clip": "Falcon",
+      "rank": 2,
+      "power": 11670,
+      "j": 0,
+      "combo": false,
+      "dist": 8.99530154399723,
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 116,
+      "i": 3,
+      "clip": "Hunt",
+      "rank": 2,
+      "power": 9228,
+      "j": 2,
+      "combo": true,
+      "dist": 4.094059525886019,
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 157,
+      "i": 2,
+      "clip": "Barrage",
+      "rank": 1,
+      "power": 1180,
+      "j": 0,
+      "combo": false,
+      "dist": 8.907631227078953,
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 164,
+      "i": 0,
+      "clip": "Triad",
+      "rank": 1,
+      "power": 2148,
+      "j": 0,
+      "combo": true,
+      "dist": 3.6201803750292934,
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 165,
+      "i": 1,
+      "clip": "RunCast",
+      "rank": 1,
+      "power": 1240,
+      "j": 0,
+      "combo": false,
+      "dist": 5.476612987869322,
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 166,
+      "i": 2,
+      "clip": "Barrage",
+      "rank": 1,
+      "power": 1923,
+      "j": 1,
+      "combo": true,
+      "dist": 8.145150123073062,
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 169,
+      "i": 3,
+      "clip": "Tricut",
+      "rank": 1,
+      "power": 1400,
+      "j": 0,
+      "combo": false,
+      "dist": 3.1440323687463048,
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 174,
+      "i": 3,
+      "clip": "Tricut",
+      "rank": 1,
+      "power": 1680,
+      "j": 1,
+      "combo": false,
+      "dist": 2.686617183120941,
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 175,
+      "i": 1,
+      "clip": "RunCast",
+      "rank": 1,
+      "power": 1510,
+      "j": 1,
+      "combo": false,
+      "dist": 4.83936122307757,
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 177,
+      "i": 0,
+      "clip": "Triad",
+      "rank": 1,
+      "power": 2667,
+      "j": 1,
+      "combo": true,
+      "dist": 3.978549335197581,
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 179,
+      "i": 2,
+      "clip": "Barrage",
+      "rank": 1,
+      "power": 2550,
+      "j": 2,
+      "combo": false,
+      "dist": 9.019688850493417,
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 185,
+      "i": 3,
+      "clip": "Tricut",
+      "rank": 1,
+      "power": 2443,
+      "j": 2,
+      "combo": true,
+      "dist": 2.817579611156805,
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 190,
+      "i": 1,
+      "clip": "RunCast",
+      "rank": 1,
+      "power": 2720,
+      "j": 2,
+      "combo": false,
+      "dist": 4.764001470580144,
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 199,
+      "i": 0,
+      "clip": "Triad",
+      "rank": 1,
+      "power": 4165,
+      "j": 2,
+      "combo": true,
+      "dist": 3.240000000000001,
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 213,
+      "i": 2,
+      "clip": "Barrage",
+      "rank": 1,
+      "power": 1180,
+      "j": 0,
+      "combo": false,
+      "dist": 7.677104615408563,
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 222,
+      "i": 2,
+      "clip": "Barrage",
+      "rank": 1,
+      "power": 1630,
+      "j": 1,
+      "combo": false,
+      "dist": 7.707660144641199,
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 228,
+      "i": 1,
+      "clip": "RunCast",
+      "rank": 1,
+      "power": 1463,
+      "j": 0,
+      "combo": true,
+      "dist": 5.941980901840082,
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 232,
+      "i": 3,
+      "clip": "Mirage",
+      "rank": 3,
+      "power": 3037,
+      "j": 0,
+      "combo": false,
+      "dist": 3.2288178351666925,
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 235,
+      "i": 2,
+      "clip": "Barrage",
+      "rank": 1,
+      "power": 2550,
+      "j": 2,
+      "combo": false,
+      "dist": 7.777948938705107,
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 238,
+      "i": 1,
+      "clip": "RunCast",
+      "rank": 1,
+      "power": 1782,
+      "j": 1,
+      "combo": true,
+      "dist": 6.821929211204961,
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 238,
+      "i": 3,
+      "clip": "Mirage",
+      "rank": 3,
+      "power": 3141,
+      "j": 1,
+      "combo": false,
+      "dist": 3.2319219765772615,
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 243,
+      "i": 3,
+      "clip": "Mirage",
+      "rank": 3,
+      "power": 3245,
+      "j": 2,
+      "combo": false,
+      "dist": 3.245929053153057,
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 249,
+      "i": 3,
+      "clip": "Mirage",
+      "rank": 3,
+      "power": 3349,
+      "j": 3,
+      "combo": false,
+      "dist": 3.2633054292553028,
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 255,
+      "i": 3,
+      "clip": "Mirage",
+      "rank": 3,
+      "power": 3453,
+      "j": 4,
+      "combo": false,
+      "dist": 3.2812920063766304,
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 261,
+      "i": 3,
+      "clip": "Mirage",
+      "rank": 3,
+      "power": 3557,
+      "j": 5,
+      "combo": false,
+      "dist": 3.2845412588612493,
+      "break": true,
+      "kill": false
+    },
+    {
+      "t": 266,
+      "i": 3,
+      "clip": "Mirage",
+      "rank": 3,
+      "power": 4174,
+      "j": 6,
+      "combo": false,
+      "dist": 3.2852211767441934,
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 282,
+      "i": 3,
+      "clip": "Mirage",
+      "rank": 3,
+      "power": 19357,
+      "j": 7,
+      "combo": false,
+      "dist": 3.2906650174124112,
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 300,
+      "i": 1,
+      "clip": "RunCast",
+      "rank": 1,
+      "power": 1240,
+      "j": 0,
+      "combo": false,
+      "dist": 7.312789789538627,
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 310,
+      "i": 1,
+      "clip": "RunCast",
+      "rank": 1,
+      "power": 1510,
+      "j": 1,
+      "combo": false,
+      "dist": 7.054153858190152,
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 318,
+      "i": 0,
+      "clip": "Vault",
+      "rank": 2,
+      "power": 13263,
+      "j": 0,
+      "combo": true,
+      "dist": 3.2080320033262706,
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 323,
+      "i": 2,
+      "clip": "Falcon",
+      "rank": 2,
+      "power": 11670,
+      "j": 0,
+      "combo": false,
+      "dist": 8.462697176905882,
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 325,
+      "i": 1,
+      "clip": "RunCast",
+      "rank": 1,
+      "power": 3210,
+      "j": 2,
+      "combo": true,
+      "dist": 7.026611812000615,
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 377,
+      "i": 2,
+      "clip": "Barrage",
+      "rank": 1,
+      "power": 1180,
+      "j": 0,
+      "combo": false,
+      "dist": 5.424725797778706,
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 380,
+      "i": 3,
+      "clip": "Hunt",
+      "rank": 2,
+      "power": 3151,
+      "j": 0,
+      "combo": true,
+      "dist": 3.1899197076295986,
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 383,
+      "i": 0,
+      "clip": "Rift",
+      "rank": 3,
+      "power": 4790,
+      "j": 0,
+      "combo": false,
+      "dist": 2.9276968914316455,
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 386,
+      "i": 2,
+      "clip": "Barrage",
+      "rank": 1,
+      "power": 1630,
+      "j": 1,
+      "combo": false,
+      "dist": 5.424725797778706,
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 389,
+      "i": 3,
+      "clip": "Hunt",
+      "rank": 2,
+      "power": 3280,
+      "j": 1,
+      "combo": true,
+      "dist": 3.345706960259696,
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 399,
+      "i": 2,
+      "clip": "Barrage",
+      "rank": 1,
+      "power": 2550,
+      "j": 2,
+      "combo": false,
+      "dist": 5.424725797778706,
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 401,
+      "i": 1,
+      "clip": "Nova",
+      "rank": 2,
+      "power": 18821,
+      "j": 0,
+      "combo": true,
+      "dist": 7.857918292103741,
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 402,
+      "i": 0,
+      "clip": "Rift",
+      "rank": 3,
+      "power": 5980,
+      "j": 1,
+      "combo": false,
+      "dist": 3.1021910467525506,
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 404,
+      "i": 3,
+      "clip": "Tricut",
+      "rank": 1,
+      "power": 1400,
+      "j": 0,
+      "combo": false,
+      "dist": 3.3430519489412354,
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 409,
+      "i": 3,
+      "clip": "Tricut",
+      "rank": 1,
+      "power": 1680,
+      "j": 1,
+      "combo": false,
+      "dist": 3.5142513113941707,
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 415,
+      "i": 0,
+      "clip": "Rift",
+      "rank": 3,
+      "power": 15780,
+      "j": 2,
+      "combo": false,
+      "dist": 4.374913387250932,
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 420,
+      "i": 3,
+      "clip": "Tricut",
+      "rank": 1,
+      "power": 2070,
+      "j": 2,
+      "combo": false,
+      "dist": 4.353066724146099,
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 424,
+      "i": 0,
+      "clip": "Rift",
+      "rank": 3,
+      "power": 6130,
+      "j": 3,
+      "combo": false,
+      "dist": 4.854558513462858,
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 426,
+      "i": 2,
+      "clip": "Barrage",
+      "rank": 1,
+      "power": 1180,
+      "j": 0,
+      "combo": false,
+      "dist": 4.245195799537105,
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 469,
+      "i": 3,
+      "clip": "Tricut",
+      "rank": 1,
+      "power": 1400,
+      "j": 0,
+      "combo": false,
+      "dist": 3.3399999999999994,
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 474,
+      "i": 3,
+      "clip": "Tricut",
+      "rank": 1,
+      "power": 1680,
+      "j": 1,
+      "combo": false,
+      "dist": 3.28482943372859,
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 477,
+      "i": 0,
+      "clip": "Triad",
+      "rank": 1,
+      "power": 1820,
+      "j": 0,
+      "combo": false,
+      "dist": 2.6799999999999993,
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 484,
+      "i": 1,
+      "clip": "RunCast",
+      "rank": 1,
+      "power": 1240,
+      "j": 0,
+      "combo": false,
+      "dist": 6.149410874947725,
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 485,
+      "i": 3,
+      "clip": "Tricut",
+      "rank": 1,
+      "power": 2443,
+      "j": 2,
+      "combo": true,
+      "dist": 3.0600082446635866,
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 490,
+      "i": 0,
+      "clip": "Triad",
+      "rank": 1,
+      "power": 2260,
+      "j": 1,
+      "combo": false,
+      "dist": 2.8683430716774105,
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 494,
+      "i": 1,
+      "clip": "RunCast",
+      "rank": 1,
+      "power": 1510,
+      "j": 1,
+      "combo": false,
+      "dist": 6.121716045718562,
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 509,
+      "i": 1,
+      "clip": "RunCast",
+      "rank": 1,
+      "power": 2720,
+      "j": 2,
+      "combo": false,
+      "dist": 6.121716045718562,
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 510,
+      "i": 2,
+      "clip": "Tempest",
+      "rank": 3,
+      "power": 6927,
+      "j": 0,
+      "combo": true,
+      "dist": 5.6797143852582535,
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 519,
+      "i": 2,
+      "clip": "Tempest",
+      "rank": 3,
+      "power": 6220,
+      "j": 1,
+      "combo": false,
+      "dist": 5.7500125063473195,
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 525,
+      "i": 3,
+      "clip": "Tricut",
+      "rank": 1,
+      "power": 1652,
+      "j": 0,
+      "combo": true,
+      "dist": 3.3968656152936094,
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 528,
+      "i": 2,
+      "clip": "Tempest",
+      "rank": 3,
+      "power": 6980,
+      "j": 2,
+      "combo": false,
+      "dist": 5.307248375890781,
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 530,
+      "i": 3,
+      "clip": "Tricut",
+      "rank": 1,
+      "power": 1982,
+      "j": 1,
+      "combo": true,
+      "dist": 3.6762428513288694,
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 538,
+      "i": 2,
+      "clip": "Tempest",
+      "rank": 3,
+      "power": 15060,
+      "j": 3,
+      "combo": false,
+      "dist": 4.359881000291891,
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 541,
+      "i": 3,
+      "clip": "Tricut",
+      "rank": 1,
+      "power": 2443,
+      "j": 2,
+      "combo": true,
+      "dist": 3.7555192516909623,
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 550,
+      "i": 1,
+      "clip": "RunCast",
+      "rank": 1,
+      "power": 1240,
+      "j": 0,
+      "combo": false,
+      "dist": 7.292865766356717,
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 605,
+      "i": 3,
+      "clip": "Hunt",
+      "rank": 2,
+      "power": 2670,
+      "j": 0,
+      "combo": false,
+      "dist": 2.68,
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 609,
+      "i": 0,
+      "clip": "Triad",
+      "rank": 1,
+      "power": 1820,
+      "j": 0,
+      "combo": false,
+      "dist": 3.24,
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 613,
+      "i": 2,
+      "clip": "Falcon",
+      "rank": 2,
+      "power": 11670,
+      "j": 0,
+      "combo": false,
+      "dist": 6.2854981090054345,
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 614,
+      "i": 3,
+      "clip": "Hunt",
+      "rank": 2,
+      "power": 3280,
+      "j": 1,
+      "combo": true,
+      "dist": 2.6799999999999997,
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 622,
+      "i": 0,
+      "clip": "Triad",
+      "rank": 1,
+      "power": 2260,
+      "j": 1,
+      "combo": false,
+      "dist": 3.24,
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 635,
+      "i": 3,
+      "clip": "Tricut",
+      "rank": 1,
+      "power": 1400,
+      "j": 0,
+      "combo": false,
+      "dist": 2.6800000000000006,
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 637,
+      "i": 1,
+      "clip": "Nova",
+      "rank": 2,
+      "power": 15950,
+      "j": 0,
+      "combo": false,
+      "dist": 6.008933923519961,
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 640,
+      "i": 3,
+      "clip": "Tricut",
+      "rank": 1,
+      "power": 1982,
+      "j": 1,
+      "combo": true,
+      "dist": 2.68,
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 644,
+      "i": 0,
+      "clip": "Triad",
+      "rank": 1,
+      "power": 3530,
+      "j": 2,
+      "combo": false,
+      "dist": 3.9984653986058847,
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 651,
+      "i": 3,
+      "clip": "Tricut",
+      "rank": 1,
+      "power": 2070,
+      "j": 2,
+      "combo": false,
+      "dist": 2.6800000000000006,
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 663,
+      "i": 2,
+      "clip": "Barrage",
+      "rank": 1,
+      "power": 1180,
+      "j": 0,
+      "combo": false,
+      "dist": 7.6099999999999985,
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 672,
+      "i": 2,
+      "clip": "Barrage",
+      "rank": 1,
+      "power": 1630,
+      "j": 1,
+      "combo": false,
+      "dist": 8.018670944624072,
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 685,
+      "i": 2,
+      "clip": "Barrage",
+      "rank": 1,
+      "power": 2550,
+      "j": 2,
+      "combo": false,
+      "dist": 9.250336147742296,
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 704,
+      "i": 3,
+      "clip": "Tricut",
+      "rank": 1,
+      "power": 1652,
+      "j": 0,
+      "combo": true,
+      "dist": 3.335944723695203,
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 709,
+      "i": 3,
+      "clip": "Tricut",
+      "rank": 1,
+      "power": 1680,
+      "j": 1,
+      "combo": false,
+      "dist": 2.68,
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 718,
+      "i": 1,
+      "clip": "RunCast",
+      "rank": 1,
+      "power": 1240,
+      "j": 0,
+      "combo": false,
+      "dist": 5.652773248778264,
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 720,
+      "i": 3,
+      "clip": "Tricut",
+      "rank": 1,
+      "power": 2443,
+      "j": 2,
+      "combo": true,
+      "dist": 2.6799999999999997,
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 721,
+      "i": 0,
+      "clip": "Triad",
+      "rank": 1,
+      "power": 1820,
+      "j": 0,
+      "combo": false,
+      "dist": 3.4816103932556737,
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 723,
+      "i": 2,
+      "clip": "Barrage",
+      "rank": 1,
+      "power": 1180,
+      "j": 0,
+      "combo": false,
+      "dist": 7.110138308333376,
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 728,
+      "i": 1,
+      "clip": "RunCast",
+      "rank": 1,
+      "power": 1782,
+      "j": 1,
+      "combo": true,
+      "dist": 5.825108430636456,
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 732,
+      "i": 2,
+      "clip": "Barrage",
+      "rank": 1,
+      "power": 1630,
+      "j": 1,
+      "combo": false,
+      "dist": 7.110138308333376,
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 734,
+      "i": 0,
+      "clip": "Triad",
+      "rank": 1,
+      "power": 2667,
+      "j": 1,
+      "combo": true,
+      "dist": 3.270902181290445,
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 743,
+      "i": 1,
+      "clip": "RunCast",
+      "rank": 1,
+      "power": 2720,
+      "j": 2,
+      "combo": false,
+      "dist": 6.7249963273737805,
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 745,
+      "i": 2,
+      "clip": "Barrage",
+      "rank": 1,
+      "power": 3009,
+      "j": 2,
+      "combo": true,
+      "dist": 7.110138308333376,
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 756,
+      "i": 0,
+      "clip": "Triad",
+      "rank": 1,
+      "power": 3530,
+      "j": 2,
+      "combo": false,
+      "dist": 3.1725461421824854,
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 757,
+      "i": 3,
+      "clip": "Tricut",
+      "rank": 1,
+      "power": 1400,
+      "j": 0,
+      "combo": false,
+      "dist": 2.6799999999999997,
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 762,
+      "i": 3,
+      "clip": "Tricut",
+      "rank": 1,
+      "power": 1680,
+      "j": 1,
+      "combo": false,
+      "dist": 2.6800000000000006,
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 773,
+      "i": 3,
+      "clip": "Tricut",
+      "rank": 1,
+      "power": 2070,
+      "j": 2,
+      "combo": false,
+      "dist": 2.7217641487670807,
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 853,
+      "i": 1,
+      "clip": "Gate",
+      "rank": 3,
+      "power": 5210,
+      "j": 0,
+      "combo": false,
+      "dist": 4.068533997330072,
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 862,
+      "i": 1,
+      "clip": "Gate",
+      "rank": 3,
+      "power": 5580,
+      "j": 1,
+      "combo": false,
+      "dist": 2.3776073150638948,
+      "break": false,
+      "kill": false
+    }
+  ],
+  "enemy": [
+    {
+      "start": 31,
+      "t": 60,
+      "i": 0,
+      "loss": 4,
+      "kind": "sweep",
+      "air": false,
+      "guard": true
+    },
+    {
+      "start": 99,
+      "t": 131,
+      "i": 0,
+      "loss": 4,
+      "kind": "rush",
+      "air": false,
+      "guard": true
+    },
+    {
+      "start": 177,
+      "t": 201,
+      "i": 3,
+      "loss": 17,
+      "kind": "smash",
+      "air": false,
+      "guard": false
+    },
+    {
+      "start": 312,
+      "t": 341,
+      "i": 0,
+      "loss": 4,
+      "kind": "sweep",
+      "air": false,
+      "guard": true
+    },
+    {
+      "start": 367,
+      "t": 391,
+      "i": 0,
+      "loss": 9,
+      "kind": "smash",
+      "air": true,
+      "guard": false
+    },
+    {
+      "start": 367,
+      "t": 391,
+      "i": 3,
+      "loss": 17,
+      "kind": "smash",
+      "air": false,
+      "guard": false
+    },
+    {
+      "start": 420,
+      "t": 455,
+      "i": 0,
+      "loss": 14,
+      "kind": "pulse",
+      "air": false,
+      "guard": false
+    },
+    {
+      "start": 420,
+      "t": 455,
+      "i": 3,
+      "loss": 0,
+      "kind": "pulse",
+      "air": true,
+      "guard": false
+    },
+    {
+      "start": 420,
+      "t": 461,
+      "i": 2,
+      "loss": 0,
+      "kind": "pulse",
+      "air": true,
+      "guard": false
+    },
+    {
+      "start": 420,
+      "t": 462,
+      "i": 1,
+      "loss": 0,
+      "kind": "pulse",
+      "air": true,
+      "guard": false
+    },
+    {
+      "start": 481,
+      "t": 510,
+      "i": 0,
+      "loss": 4,
+      "kind": "sweep",
+      "air": false,
+      "guard": true
+    },
+    {
+      "start": 481,
+      "t": 510,
+      "i": 3,
+      "loss": 18,
+      "kind": "sweep",
+      "air": false,
+      "guard": false
+    },
+    {
+      "start": 535,
+      "t": 569,
+      "i": 2,
+      "loss": 19,
+      "kind": "mark",
+      "air": false,
+      "guard": false
+    },
+    {
+      "start": 593,
+      "t": 622,
+      "i": 3,
+      "loss": 18,
+      "kind": "sweep",
+      "air": false,
+      "guard": false
+    },
+    {
+      "start": 715,
+      "t": 791,
+      "i": 0,
+      "loss": 67,
+      "kind": "doom",
+      "air": false,
+      "guard": false
+    },
+    {
+      "start": 715,
+      "t": 791,
+      "i": 1,
+      "loss": 85,
+      "kind": "doom",
+      "air": false,
+      "guard": false
+    },
+    {
+      "start": 715,
+      "t": 791,
+      "i": 2,
+      "loss": 85,
+      "kind": "doom",
+      "air": true,
+      "guard": false
+    },
+    {
+      "start": 715,
+      "t": 791,
+      "i": 3,
+      "loss": 85,
+      "kind": "doom",
+      "air": false,
+      "guard": false
+    },
+    {
+      "start": 825,
+      "t": 866,
+      "i": 1,
+      "loss": 18,
+      "kind": "jump",
+      "air": false,
+      "guard": false
+    }
+  ],
+  "shotsAI": [
+    {
+      "i": 3,
+      "a": 218,
+      "z": 239,
+      "az": -0.1514393791664561,
+      "turn": -0.28,
+      "high": 0
+    },
+    {
+      "i": 0,
+      "a": 353,
+      "z": 381,
+      "az": 1.1122574425898075,
+      "turn": -0.43,
+      "high": 0
+    },
+    {
+      "i": 2,
+      "a": 467,
+      "z": 506,
+      "az": -3.1508330696125983,
+      "turn": -0.45,
+      "high": 0
+    },
+    {
+      "i": 1,
+      "a": 803,
+      "z": 848,
+      "az": 3.368844143400759,
+      "turn": 0.55,
+      "high": 0
+    }
+  ],
+  "result": "loss",
+  "attacks": [
+    {
+      "kind": "sweep",
+      "name": "断岩横扫",
+      "start": 31,
+      "target": 0,
+      "why": "反制近身",
+      "from": [
+        1.377096668966933,
+        0.3990276608923734
+      ],
+      "end": [
+        1.377096668966933,
+        0.3990276608923734
+      ],
+      "face": -0.9022416128811854,
+      "points": [
+        [
+          1.377096668966933,
+          0.3990276608923734
+        ]
+      ],
+      "hit": 60,
+      "r": 4.35,
+      "loss": 18,
+      "rays": [
+        [
+          -0.9216228527390049,
+          0.38808673941429445
+        ],
+        [
+          -0.784718349331701,
+          0.6198524923093641
+        ],
+        [
+          -0.5909545611213461,
+          0.8067048448409598
+        ]
+      ],
+      "recover": 76,
+      "touched": [
+        0
+      ],
+      "resolve": 0,
+      "block": true
+    },
+    {
+      "kind": "rush",
+      "name": "锁魂追撞",
+      "start": 99,
+      "target": 1,
+      "why": "突袭后排",
+      "from": [
+        -0.8670710543431017,
+        2.675981817140025
+      ],
+      "end": [
+        -3.665085613340222,
+        4.03
+      ],
+      "face": -0.7781464548408985,
+      "points": [
+        [
+          -3.665085613340222,
+          4.03
+        ]
+      ],
+      "hit": 141,
+      "r": 1.92,
+      "loss": 24,
+      "rays": [
+        [
+          -0.8664994656429318,
+          0.4991780003571007
+        ],
+        [
+          -0.7019605015045463,
+          0.7122158762113394
+        ],
+        [
+          -0.48655873785404125,
+          0.8736478664873407
+        ]
+      ],
+      "recover": 157,
+      "touched": [
+        0
+      ],
+      "resolve": 0,
+      "block": true
+    },
+    {
+      "kind": "smash",
+      "name": "裂地反击",
+      "start": 177,
+      "target": 3,
+      "why": "压制输出",
+      "from": [
+        -3.6858646610497776,
+        2.0995154704875083
+      ],
+      "end": [
+        -3.6858646610497776,
+        2.0995154704875083
+      ],
+      "face": -2.009625828763822,
+      "points": [
+        [
+          -6.111933601449666,
+          0.9608366323479005
+        ]
+      ],
+      "hit": 201,
+      "r": 2.47,
+      "loss": 17,
+      "rays": [
+        [
+          -0.7591243264591416,
+          -0.6509456636140643
+        ],
+        [
+          -0.9052496046268238,
+          -0.4248801634849281
+        ],
+        [
+          -0.9857821193129823,
+          -0.16802860840584616
+        ]
+      ],
+      "recover": 217,
+      "touched": [
+        3
+      ],
+      "resolve": 0
+    },
+    {
+      "kind": "pulse",
+      "name": "赤焰震波",
+      "start": 235,
+      "target": 3,
+      "why": "打断奥义",
+      "from": [
+        -3.925731300528966,
+        1.4384828611119838
+      ],
+      "end": [
+        -3.925731300528966,
+        1.4384828611119838
+      ],
+      "face": -1.3768674494122537,
+      "points": [
+        [
+          -3.925731300528966,
+          1.4384828611119838
+        ]
+      ],
+      "hit": 263,
+      "r": 8.45,
+      "loss": 18,
+      "rays": [
+        [
+          -0.9971079871842462,
+          -0.07599777558179692
+        ],
+        [
+          -0.9812546544482379,
+          0.1927156016612804
+        ],
+        [
+          -0.8943013685773146,
+          0.4474651518953652
+        ]
+      ],
+      "recover": 262,
+      "touched": [],
+      "resolve": 0,
+      "interrupt": 261
+    },
+    {
+      "kind": "sweep",
+      "name": "断岩横扫",
+      "start": 312,
+      "target": 3,
+      "why": "打断奥义",
+      "from": [
+        -4.757095101319039,
+        1.657165449554317
+      ],
+      "end": [
+        -4.757095101319039,
+        1.657165449554317
+      ],
+      "face": -0.8417249327627171,
+      "points": [
+        [
+          -4.757095101319039,
+          1.657165449554317
+        ]
+      ],
+      "hit": 341,
+      "r": 4.35,
+      "loss": 18,
+      "rays": [
+        [
+          -0.8964643639907495,
+          0.4431158359782022
+        ],
+        [
+          -0.7457933400934044,
+          0.6661773741822247
+        ],
+        [
+          -0.5410834677803139,
+          0.8409688941303537
+        ]
+      ],
+      "recover": 357,
+      "touched": [
+        0
+      ],
+      "resolve": 0,
+      "block": true
+    },
+    {
+      "kind": "smash",
+      "name": "裂地反击",
+      "start": 367,
+      "target": 0,
+      "why": "打断奥义",
+      "from": [
+        -4.651985205734528,
+        2.582862760755838
+      ],
+      "end": [
+        -4.651985205734528,
+        2.582862760755838
+      ],
+      "face": -0.20555613214295274,
+      "points": [
+        [
+          -5.221947716324432,
+          5.316482025950121
+        ]
+      ],
+      "hit": 391,
+      "r": 2.47,
+      "loss": 17,
+      "rays": [
+        [
+          -0.45783294069695807,
+          0.8890382435040551
+        ],
+        [
+          -0.20411161568018735,
+          0.9789476228810321
+        ],
+        [
+          0.06439927109138947,
+          0.997924212494565
+        ]
+      ],
+      "recover": 407,
+      "touched": [
+        0,
+        3
+      ],
+      "resolve": 0
+    },
+    {
+      "kind": "pulse",
+      "name": "赤焰震波",
+      "start": 420,
+      "target": 1,
+      "why": "压制输出",
+      "from": [
+        -5,
+        0.7330232213387249
+      ],
+      "end": [
+        -5,
+        0.7330232213387249
+      ],
+      "face": -2.477140115036829,
+      "points": [
+        [
+          -5,
+          0.7330232213387249
+        ]
+      ],
+      "hit": 448,
+      "r": 8.45,
+      "loss": 18,
+      "rays": [
+        [
+          -0.3843028261325448,
+          -0.9232070936829607
+        ],
+        [
+          -0.6166282336770841,
+          -0.787254483272264
+        ],
+        [
+          -0.8042738648584136,
+          -0.5942588243397908
+        ]
+      ],
+      "recover": 474,
+      "touched": [
+        0,
+        3,
+        2,
+        1
+      ],
+      "resolve": 0
+    },
+    {
+      "kind": "sweep",
+      "name": "断岩横扫",
+      "start": 481,
+      "target": 0,
+      "why": "压制输出",
+      "from": [
+        -4.998619948645926,
+        1.9293473630726758
+      ],
+      "end": [
+        -4.998619948645926,
+        1.9293473630726758
+      ],
+      "face": -0.06710590896254466,
+      "points": [
+        [
+          -4.998619948645926,
+          1.9293473630726758
+        ]
+      ],
+      "hit": 510,
+      "r": 4.35,
+      "loss": 18,
+      "rays": [
+        [
+          -0.3307572815181138,
+          0.9437158580434829
+        ],
+        [
+          -0.0670555550462865,
+          0.9977492433158917
+        ],
+        [
+          0.2015048967315701,
+          0.9794875071144089
+        ]
+      ],
+      "recover": 526,
+      "touched": [
+        0,
+        3
+      ],
+      "resolve": 0,
+      "block": true
+    },
+    {
+      "kind": "mark",
+      "name": "陨火点名",
+      "start": 535,
+      "target": 2,
+      "why": "打断奥义",
+      "from": [
+        -3.553519444016658,
+        2.4586896130861042
+      ],
+      "end": [
+        -3.553519444016658,
+        2.4586896130861042
+      ],
+      "face": 1.2208188345594475,
+      "points": [
+        [
+          -4.201534257549898,
+          5.4171122781379815
+        ],
+        [
+          -8.85,
+          -2.2997007706928487
+        ],
+        [
+          0.512007273071511,
+          3.942619013472062
+        ],
+        [
+          -6.811006631662458,
+          4.692954503019223
+        ]
+      ],
+      "hit": 569,
+      "r": 1.93,
+      "loss": 19,
+      "rays": [
+        [
+          0.8138915342589668,
+          0.581016841805455
+        ],
+        [
+          0.9393804304725506,
+          0.3428766641887509
+        ],
+        [
+          0.9968035047512457,
+          0.07989225817082281
+        ]
+      ],
+      "recover": 585,
+      "touched": [
+        2
+      ],
+      "resolve": 0
+    },
+    {
+      "kind": "sweep",
+      "name": "断岩横扫",
+      "start": 593,
+      "target": 3,
+      "why": "反制近身",
+      "from": [
+        -3.6359248630619363,
+        1.0943041044628181
+      ],
+      "end": [
+        -3.6359248630619363,
+        1.0943041044628181
+      ],
+      "face": 3.1222907245347784,
+      "points": [
+        [
+          -3.6359248630619363,
+          1.0943041044628181
+        ]
+      ],
+      "hit": 622,
+      "r": 4.35,
+      "loss": 18,
+      "rays": [
+        [
+          0.28528323327876604,
+          -0.9584432569589152
+        ],
+        [
+          0.019300730541861794,
+          -0.9998137235508174
+        ],
+        [
+          -0.24808026852907272,
+          -0.9687394801320648
+        ]
+      ],
+      "recover": 638,
+      "touched": [
+        3
+      ],
+      "resolve": 0
+    },
+    {
+      "kind": "jump",
+      "name": "坠天震击",
+      "start": 645,
+      "target": 1,
+      "why": "压制输出",
+      "from": [
+        -4.340848740289206,
+        0.12688933957917603
+      ],
+      "end": [
+        -5,
+        -2.88
+      ],
+      "face": -2.511884594631082,
+      "points": [
+        [
+          -5,
+          -2.88
+        ]
+      ],
+      "hit": 686,
+      "r": 3.44,
+      "loss": 26,
+      "rays": [
+        [
+          -0.3520009915736369,
+          -0.9359996270999131
+        ],
+        [
+          -0.5889088364471764,
+          -0.8081994694098932
+        ],
+        [
+          -0.7831454027873406,
+          -0.6218386270513067
+        ]
+      ],
+      "recover": 702,
+      "touched": [],
+      "resolve": 0
+    },
+    {
+      "kind": "doom",
+      "name": "日蚀灭界",
+      "start": 715,
+      "target": 3,
+      "why": "追击残血",
+      "from": [
+        -2.948614353468801,
+        -2.6797319825556025
+      ],
+      "end": [
+        -2.948614353468801,
+        -2.6797319825556025
+      ],
+      "face": 1.5426027829074545,
+      "points": [
+        [
+          -2.948614353468801,
+          -2.6797319825556025
+        ]
+      ],
+      "hit": 791,
+      "r": 30,
+      "loss": 85,
+      "rays": [
+        [
+          0.9558687743524,
+          0.29379395197662006
+        ],
+        [
+          0.999602588366991,
+          0.028189808974376694
+        ],
+        [
+          0.9709069908478385,
+          -0.23945691704938357
+        ]
+      ],
+      "recover": 813,
+      "touched": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "resolve": 27171
+    },
+    {
+      "kind": "jump",
+      "name": "坠天震击",
+      "start": 825,
+      "target": 1,
+      "why": "打断奥义",
+      "from": [
+        -4.033276818710133,
+        -0.9378447570738003
+      ],
+      "end": [
+        -5,
+        3.0645881008216587
+      ],
+      "face": -0.5630141863211856,
+      "points": [
+        [
+          -5,
+          3.0645881008216587
+        ]
+      ],
+      "hit": 866,
+      "r": 3.44,
+      "loss": 26,
+      "rays": [
+        [
+          -0.7399622171457614,
+          0.6726484350659928
+        ],
+        [
+          -0.5337375658238159,
+          0.8456501704774071
+        ],
+        [
+          -0.28883924733057376,
+          0.9573776105599648
+        ]
+      ],
+      "recover": 867,
+      "touched": [
+        1
+      ],
+      "resolve": 0
+    }
+  ],
+  "decisions": [
+    {
+      "t": 10,
+      "i": 1,
+      "why": "远程掩护"
+    },
+    {
+      "t": 19,
+      "i": 2,
+      "why": "远程掩护"
+    },
+    {
+      "t": 21,
+      "i": 0,
+      "why": "近身压制"
+    },
+    {
+      "t": 23,
+      "i": 3,
+      "why": "近身压制"
+    },
+    {
+      "t": 44,
+      "i": 0,
+      "why": "架盾格挡"
+    },
+    {
+      "t": 45,
+      "i": 3,
+      "why": "换影避险"
+    },
+    {
+      "t": 68,
+      "i": 0,
+      "why": "反击窗口"
+    },
+    {
+      "t": 71,
+      "i": 2,
+      "why": "反击窗口"
+    },
+    {
+      "t": 71,
+      "i": 3,
+      "why": "反击窗口"
+    },
+    {
+      "t": 77,
+      "i": 1,
+      "why": "集中破盾"
+    },
+    {
+      "t": 115,
+      "i": 0,
+      "why": "架盾格挡"
+    },
+    {
+      "t": 115,
+      "i": 1,
+      "why": "星隙脱身"
+    },
+    {
+      "t": 141,
+      "i": 3,
+      "why": "换影避险"
+    },
+    {
+      "t": 145,
+      "i": 2,
+      "why": "远程掩护"
+    },
+    {
+      "t": 149,
+      "i": 0,
+      "why": "近身压制"
+    },
+    {
+      "t": 151,
+      "i": 1,
+      "why": "移动牵制"
+    },
+    {
+      "t": 164,
+      "i": 3,
+      "why": "协攻标记"
+    },
+    {
+      "t": 201,
+      "i": 2,
+      "why": "远程掩护"
+    },
+    {
+      "t": 201,
+      "i": 3,
+      "why": "受击"
+    },
+    {
+      "t": 211,
+      "i": 3,
+      "why": "抓住硬直"
+    },
+    {
+      "t": 214,
+      "i": 1,
+      "why": "移动牵制"
+    },
+    {
+      "t": 237,
+      "i": 0,
+      "why": "协攻标记"
+    },
+    {
+      "t": 246,
+      "i": 0,
+      "why": "跃过震波"
+    },
+    {
+      "t": 246,
+      "i": 1,
+      "why": "跃过震波"
+    },
+    {
+      "t": 246,
+      "i": 2,
+      "why": "跃过震波"
+    },
+    {
+      "t": 278,
+      "i": 0,
+      "why": "反击窗口"
+    },
+    {
+      "t": 286,
+      "i": 1,
+      "why": "移动牵制"
+    },
+    {
+      "t": 286,
+      "i": 2,
+      "why": "反击窗口"
+    },
+    {
+      "t": 324,
+      "i": 0,
+      "why": "架盾格挡"
+    },
+    {
+      "t": 324,
+      "i": 3,
+      "why": "换影避险"
+    },
+    {
+      "t": 349,
+      "i": 0,
+      "why": "抓住硬直"
+    },
+    {
+      "t": 350,
+      "i": 1,
+      "why": "反击窗口"
+    },
+    {
+      "t": 360,
+      "i": 3,
+      "why": "技能追击"
+    },
+    {
+      "t": 365,
+      "i": 2,
+      "why": "远程掩护"
+    },
+    {
+      "t": 391,
+      "i": 3,
+      "why": "受击"
+    },
+    {
+      "t": 399,
+      "i": 3,
+      "why": "近身压制"
+    },
+    {
+      "t": 414,
+      "i": 2,
+      "why": "远程掩护"
+    },
+    {
+      "t": 431,
+      "i": 2,
+      "why": "跃过震波"
+    },
+    {
+      "t": 432,
+      "i": 1,
+      "why": "跃过震波"
+    },
+    {
+      "t": 432,
+      "i": 3,
+      "why": "跃过震波"
+    },
+    {
+      "t": 455,
+      "i": 0,
+      "why": "受击"
+    },
+    {
+      "t": 462,
+      "i": 0,
+      "why": "近身压制"
+    },
+    {
+      "t": 464,
+      "i": 3,
+      "why": "近身压制"
+    },
+    {
+      "t": 465,
+      "i": 2,
+      "why": "抓住硬直"
+    },
+    {
+      "t": 470,
+      "i": 1,
+      "why": "移动牵制"
+    },
+    {
+      "t": 493,
+      "i": 0,
+      "why": "架盾格挡"
+    },
+    {
+      "t": 510,
+      "i": 3,
+      "why": "受击"
+    },
+    {
+      "t": 518,
+      "i": 0,
+      "why": "反击窗口"
+    },
+    {
+      "t": 520,
+      "i": 3,
+      "why": "协攻标记"
+    },
+    {
+      "t": 536,
+      "i": 1,
+      "why": "移动牵制"
+    },
+    {
+      "t": 552,
+      "i": 0,
+      "why": "撤出落点"
+    },
+    {
+      "t": 552,
+      "i": 1,
+      "why": "星隙脱身"
+    },
+    {
+      "t": 552,
+      "i": 3,
+      "why": "换影避险"
+    },
+    {
+      "t": 569,
+      "i": 2,
+      "why": "受击"
+    },
+    {
+      "t": 576,
+      "i": 2,
+      "why": "反击窗口"
+    },
+    {
+      "t": 585,
+      "i": 3,
+      "why": "技能追击"
+    },
+    {
+      "t": 586,
+      "i": 1,
+      "why": "留招打断"
+    },
+    {
+      "t": 586,
+      "i": 1,
+      "why": "技能追击"
+    },
+    {
+      "t": 594,
+      "i": 0,
+      "why": "近身压制"
+    },
+    {
+      "t": 622,
+      "i": 3,
+      "why": "受击"
+    },
+    {
+      "t": 630,
+      "i": 3,
+      "why": "近身压制"
+    },
+    {
+      "t": 651,
+      "i": 2,
+      "why": "远程掩护"
+    },
+    {
+      "t": 667,
+      "i": 1,
+      "why": "星隙脱身"
+    },
+    {
+      "t": 667,
+      "i": 3,
+      "why": "换影避险"
+    },
+    {
+      "t": 683,
+      "i": 0,
+      "why": "撤出落点"
+    },
+    {
+      "t": 699,
+      "i": 3,
+      "why": "协攻标记"
+    },
+    {
+      "t": 704,
+      "i": 1,
+      "why": "留招打断"
+    },
+    {
+      "t": 704,
+      "i": 1,
+      "why": "移动牵制"
+    },
+    {
+      "t": 706,
+      "i": 0,
+      "why": "近身压制"
+    },
+    {
+      "t": 711,
+      "i": 2,
+      "why": "远程掩护"
+    },
+    {
+      "t": 752,
+      "i": 3,
+      "why": "近身压制"
+    },
+    {
+      "t": 766,
+      "i": 2,
+      "why": "反击窗口"
+    },
+    {
+      "t": 769,
+      "i": 1,
+      "why": "反击窗口"
+    },
+    {
+      "t": 791,
+      "i": 0,
+      "why": "倒地"
+    },
+    {
+      "t": 791,
+      "i": 1,
+      "why": "受击"
+    },
+    {
+      "t": 791,
+      "i": 2,
+      "why": "倒地"
+    },
+    {
+      "t": 791,
+      "i": 3,
+      "why": "倒地"
+    },
+    {
+      "t": 802,
+      "i": 1,
+      "why": "抓住硬直"
+    },
+    {
+      "t": 866,
+      "i": 1,
+      "why": "倒地"
+    }
+  ],
+  "moves": [
+    {
+      "i": 1,
+      "clip": "Triad",
+      "n": 72,
+      "d": 45,
+      "title": "引星三式",
+      "rank": 1,
+      "hits": [
+        [
+          22,
+          1240
+        ],
+        [
+          39,
+          1510
+        ],
+        [
+          63,
+          2720
+        ]
+      ],
+      "start": 10,
+      "end": 55,
+      "why": "远程掩护"
+    },
+    {
+      "i": 2,
+      "clip": "Barrage",
+      "n": 60,
+      "d": 38,
+      "title": "穿林连矢",
+      "rank": 1,
+      "hits": [
+        [
+          19,
+          1180
+        ],
+        [
+          33,
+          1630
+        ],
+        [
+          54,
+          2550
+        ]
+      ],
+      "start": 19,
+      "end": 57,
+      "why": "远程掩护"
+    },
+    {
+      "i": 0,
+      "clip": "Triad",
+      "n": 117,
+      "d": 72,
+      "title": "三连斩",
+      "rank": 1,
+      "hits": [
+        [
+          24,
+          1820
+        ],
+        [
+          46,
+          2260
+        ],
+        [
+          82,
+          3530
+        ]
+      ],
+      "start": 21,
+      "end": 44,
+      "why": "近身压制"
+    },
+    {
+      "i": 3,
+      "clip": "Tricut",
+      "n": 54,
+      "d": 33,
+      "title": "月牙三切",
+      "rank": 1,
+      "hits": [
+        [
+          8,
+          1400
+        ],
+        [
+          17,
+          1680
+        ],
+        [
+          35,
+          2070
+        ]
+      ],
+      "start": 23,
+      "end": 45,
+      "why": "近身压制"
+    },
+    {
+      "i": 3,
+      "clip": "Shift",
+      "n": 18,
+      "d": 13,
+      "title": "换影",
+      "rank": 1,
+      "hits": [],
+      "start": 45,
+      "end": 58,
+      "why": "换影避险"
+    },
+    {
+      "i": 0,
+      "clip": "Vault",
+      "n": 108,
+      "d": 67,
+      "title": "腾空旋斩",
+      "rank": 2,
+      "hits": [
+        [
+          65,
+          11240
+        ]
+      ],
+      "start": 68,
+      "end": 115,
+      "why": "反击窗口"
+    },
+    {
+      "i": 2,
+      "clip": "Falcon",
+      "n": 84,
+      "d": 57,
+      "title": "猎隼破空",
+      "rank": 2,
+      "hits": [
+        [
+          54,
+          11670
+        ]
+      ],
+      "start": 71,
+      "end": 128,
+      "why": "反击窗口"
+    },
+    {
+      "i": 3,
+      "clip": "Hunt",
+      "n": 90,
+      "d": 61,
+      "title": "双月回猎",
+      "rank": 2,
+      "hits": [
+        [
+          29,
+          2670
+        ],
+        [
+          43,
+          2780
+        ],
+        [
+          66,
+          7820
+        ]
+      ],
+      "start": 71,
+      "end": 132,
+      "why": "反击窗口"
+    },
+    {
+      "i": 1,
+      "clip": "Nova",
+      "n": 108,
+      "d": 70,
+      "title": "坠星天幕",
+      "rank": 2,
+      "hits": [
+        [
+          78,
+          15950
+        ]
+      ],
+      "start": 77,
+      "end": 115,
+      "why": "集中破盾"
+    },
+    {
+      "i": 1,
+      "clip": "Blink",
+      "n": 22,
+      "d": 15,
+      "title": "星隙",
+      "rank": 1,
+      "hits": [],
+      "start": 115,
+      "end": 130,
+      "why": "星隙脱身"
+    },
+    {
+      "i": 3,
+      "clip": "Shift",
+      "n": 18,
+      "d": 13,
+      "title": "换影",
+      "rank": 1,
+      "hits": [],
+      "start": 141,
+      "end": 154,
+      "why": "换影避险"
+    },
+    {
+      "i": 2,
+      "clip": "Barrage",
+      "n": 60,
+      "d": 38,
+      "title": "穿林连矢",
+      "rank": 1,
+      "hits": [
+        [
+          19,
+          1180
+        ],
+        [
+          33,
+          1630
+        ],
+        [
+          54,
+          2550
+        ]
+      ],
+      "start": 145,
+      "end": 183,
+      "why": "远程掩护"
+    },
+    {
+      "i": 0,
+      "clip": "Triad",
+      "n": 117,
+      "d": 72,
+      "title": "三连斩",
+      "rank": 1,
+      "hits": [
+        [
+          24,
+          1820
+        ],
+        [
+          46,
+          2260
+        ],
+        [
+          82,
+          3530
+        ]
+      ],
+      "start": 149,
+      "end": 221,
+      "why": "近身压制"
+    },
+    {
+      "i": 1,
+      "clip": "RunCast",
+      "n": 72,
+      "d": 45,
+      "title": "移动施法",
+      "rank": 1,
+      "hits": [
+        [
+          22,
+          1240
+        ],
+        [
+          39,
+          1510
+        ],
+        [
+          63,
+          2720
+        ]
+      ],
+      "start": 151,
+      "end": 196,
+      "why": "移动牵制"
+    },
+    {
+      "i": 3,
+      "clip": "Tricut",
+      "n": 54,
+      "d": 33,
+      "title": "月牙三切",
+      "rank": 1,
+      "hits": [
+        [
+          8,
+          1400
+        ],
+        [
+          17,
+          1680
+        ],
+        [
+          35,
+          2070
+        ]
+      ],
+      "start": 164,
+      "end": 197,
+      "why": "协攻标记"
+    },
+    {
+      "i": 2,
+      "clip": "Barrage",
+      "n": 60,
+      "d": 38,
+      "title": "穿林连矢",
+      "rank": 1,
+      "hits": [
+        [
+          19,
+          1180
+        ],
+        [
+          33,
+          1630
+        ],
+        [
+          54,
+          2550
+        ]
+      ],
+      "start": 201,
+      "end": 239,
+      "why": "远程掩护"
+    },
+    {
+      "i": 3,
+      "clip": "Mirage",
+      "n": 132,
+      "d": 95,
+      "title": "镜月千杀",
+      "rank": 3,
+      "hits": [
+        [
+          29,
+          3037
+        ],
+        [
+          37,
+          3141
+        ],
+        [
+          45,
+          3245
+        ],
+        [
+          53,
+          3349
+        ],
+        [
+          61,
+          3453
+        ],
+        [
+          69,
+          3557
+        ],
+        [
+          77,
+          3661
+        ],
+        [
+          98,
+          16980
+        ]
+      ],
+      "start": 211,
+      "end": 306,
+      "why": "抓住硬直"
+    },
+    {
+      "i": 1,
+      "clip": "RunCast",
+      "n": 72,
+      "d": 45,
+      "title": "移动施法",
+      "rank": 1,
+      "hits": [
+        [
+          22,
+          1240
+        ],
+        [
+          39,
+          1510
+        ],
+        [
+          63,
+          2720
+        ]
+      ],
+      "start": 214,
+      "end": 246,
+      "why": "移动牵制"
+    },
+    {
+      "i": 0,
+      "clip": "Triad",
+      "n": 117,
+      "d": 72,
+      "title": "三连斩",
+      "rank": 1,
+      "hits": [
+        [
+          24,
+          1820
+        ],
+        [
+          46,
+          2260
+        ],
+        [
+          82,
+          3530
+        ]
+      ],
+      "start": 237,
+      "end": 246,
+      "why": "协攻标记"
+    },
+    {
+      "i": 0,
+      "clip": "Vault",
+      "n": 108,
+      "d": 67,
+      "title": "腾空旋斩",
+      "rank": 2,
+      "hits": [
+        [
+          65,
+          11240
+        ]
+      ],
+      "start": 278,
+      "end": 324,
+      "why": "反击窗口"
+    },
+    {
+      "i": 1,
+      "clip": "RunCast",
+      "n": 72,
+      "d": 45,
+      "title": "移动施法",
+      "rank": 1,
+      "hits": [
+        [
+          22,
+          1240
+        ],
+        [
+          39,
+          1510
+        ],
+        [
+          63,
+          2720
+        ]
+      ],
+      "start": 286,
+      "end": 331,
+      "why": "移动牵制"
+    },
+    {
+      "i": 2,
+      "clip": "Falcon",
+      "n": 84,
+      "d": 57,
+      "title": "猎隼破空",
+      "rank": 2,
+      "hits": [
+        [
+          54,
+          11670
+        ]
+      ],
+      "start": 286,
+      "end": 343,
+      "why": "反击窗口"
+    },
+    {
+      "i": 3,
+      "clip": "Shift",
+      "n": 18,
+      "d": 13,
+      "title": "换影",
+      "rank": 1,
+      "hits": [],
+      "start": 324,
+      "end": 337,
+      "why": "换影避险"
+    },
+    {
+      "i": 0,
+      "clip": "Rift",
+      "n": 130,
+      "d": 96,
+      "title": "霜焰裂界",
+      "rank": 3,
+      "hits": [
+        [
+          46,
+          4790
+        ],
+        [
+          72,
+          5980
+        ],
+        [
+          90,
+          15780
+        ],
+        [
+          101,
+          6130
+        ]
+      ],
+      "start": 349,
+      "end": 445,
+      "why": "抓住硬直"
+    },
+    {
+      "i": 1,
+      "clip": "Nova",
+      "n": 108,
+      "d": 70,
+      "title": "坠星天幕",
+      "rank": 2,
+      "hits": [
+        [
+          78,
+          15950
+        ]
+      ],
+      "start": 350,
+      "end": 420,
+      "why": "反击窗口"
+    },
+    {
+      "i": 3,
+      "clip": "Hunt",
+      "n": 90,
+      "d": 61,
+      "title": "双月回猎",
+      "rank": 2,
+      "hits": [
+        [
+          29,
+          2670
+        ],
+        [
+          43,
+          2780
+        ],
+        [
+          66,
+          7820
+        ]
+      ],
+      "start": 360,
+      "end": 391,
+      "why": "技能追击"
+    },
+    {
+      "i": 2,
+      "clip": "Barrage",
+      "n": 60,
+      "d": 38,
+      "title": "穿林连矢",
+      "rank": 1,
+      "hits": [
+        [
+          19,
+          1180
+        ],
+        [
+          33,
+          1630
+        ],
+        [
+          54,
+          2550
+        ]
+      ],
+      "start": 365,
+      "end": 403,
+      "why": "远程掩护"
+    },
+    {
+      "i": 3,
+      "clip": "Tricut",
+      "n": 54,
+      "d": 33,
+      "title": "月牙三切",
+      "rank": 1,
+      "hits": [
+        [
+          8,
+          1400
+        ],
+        [
+          17,
+          1680
+        ],
+        [
+          35,
+          2070
+        ]
+      ],
+      "start": 399,
+      "end": 432,
+      "why": "近身压制"
+    },
+    {
+      "i": 2,
+      "clip": "Barrage",
+      "n": 60,
+      "d": 38,
+      "title": "穿林连矢",
+      "rank": 1,
+      "hits": [
+        [
+          19,
+          1180
+        ],
+        [
+          33,
+          1630
+        ],
+        [
+          54,
+          2550
+        ]
+      ],
+      "start": 414,
+      "end": 431,
+      "why": "远程掩护"
+    },
+    {
+      "i": 0,
+      "clip": "Triad",
+      "n": 117,
+      "d": 72,
+      "title": "三连斩",
+      "rank": 1,
+      "hits": [
+        [
+          24,
+          1820
+        ],
+        [
+          46,
+          2260
+        ],
+        [
+          82,
+          3530
+        ]
+      ],
+      "start": 462,
+      "end": 493,
+      "why": "近身压制"
+    },
+    {
+      "i": 3,
+      "clip": "Tricut",
+      "n": 54,
+      "d": 33,
+      "title": "月牙三切",
+      "rank": 1,
+      "hits": [
+        [
+          8,
+          1400
+        ],
+        [
+          17,
+          1680
+        ],
+        [
+          35,
+          2070
+        ]
+      ],
+      "start": 464,
+      "end": 497,
+      "why": "近身压制"
+    },
+    {
+      "i": 2,
+      "clip": "Tempest",
+      "n": 126,
+      "d": 96,
+      "title": "万羽天征",
+      "rank": 3,
+      "hits": [
+        [
+          59,
+          5870
+        ],
+        [
+          71,
+          6220
+        ],
+        [
+          83,
+          6980
+        ],
+        [
+          96,
+          15060
+        ]
+      ],
+      "start": 465,
+      "end": 561,
+      "why": "抓住硬直"
+    },
+    {
+      "i": 1,
+      "clip": "RunCast",
+      "n": 72,
+      "d": 45,
+      "title": "移动施法",
+      "rank": 1,
+      "hits": [
+        [
+          22,
+          1240
+        ],
+        [
+          39,
+          1510
+        ],
+        [
+          63,
+          2720
+        ]
+      ],
+      "start": 470,
+      "end": 515,
+      "why": "移动牵制"
+    },
+    {
+      "i": 0,
+      "clip": "Vault",
+      "n": 108,
+      "d": 67,
+      "title": "腾空旋斩",
+      "rank": 2,
+      "hits": [
+        [
+          65,
+          11240
+        ]
+      ],
+      "start": 518,
+      "end": 552,
+      "why": "反击窗口"
+    },
+    {
+      "i": 3,
+      "clip": "Tricut",
+      "n": 54,
+      "d": 33,
+      "title": "月牙三切",
+      "rank": 1,
+      "hits": [
+        [
+          8,
+          1400
+        ],
+        [
+          17,
+          1680
+        ],
+        [
+          35,
+          2070
+        ]
+      ],
+      "start": 520,
+      "end": 552,
+      "why": "协攻标记"
+    },
+    {
+      "i": 1,
+      "clip": "RunCast",
+      "n": 72,
+      "d": 45,
+      "title": "移动施法",
+      "rank": 1,
+      "hits": [
+        [
+          22,
+          1240
+        ],
+        [
+          39,
+          1510
+        ],
+        [
+          63,
+          2720
+        ]
+      ],
+      "start": 536,
+      "end": 552,
+      "why": "移动牵制"
+    },
+    {
+      "i": 1,
+      "clip": "Blink",
+      "n": 22,
+      "d": 15,
+      "title": "星隙",
+      "rank": 1,
+      "hits": [],
+      "start": 552,
+      "end": 567,
+      "why": "星隙脱身"
+    },
+    {
+      "i": 3,
+      "clip": "Shift",
+      "n": 18,
+      "d": 13,
+      "title": "换影",
+      "rank": 1,
+      "hits": [],
+      "start": 552,
+      "end": 565,
+      "why": "换影避险"
+    },
+    {
+      "i": 2,
+      "clip": "Falcon",
+      "n": 84,
+      "d": 57,
+      "title": "猎隼破空",
+      "rank": 2,
+      "hits": [
+        [
+          54,
+          11670
+        ]
+      ],
+      "start": 576,
+      "end": 633,
+      "why": "反击窗口"
+    },
+    {
+      "i": 3,
+      "clip": "Hunt",
+      "n": 90,
+      "d": 61,
+      "title": "双月回猎",
+      "rank": 2,
+      "hits": [
+        [
+          29,
+          2670
+        ],
+        [
+          43,
+          2780
+        ],
+        [
+          66,
+          7820
+        ]
+      ],
+      "start": 585,
+      "end": 622,
+      "why": "技能追击"
+    },
+    {
+      "i": 1,
+      "clip": "Nova",
+      "n": 108,
+      "d": 70,
+      "title": "坠星天幕",
+      "rank": 2,
+      "hits": [
+        [
+          78,
+          15950
+        ]
+      ],
+      "start": 586,
+      "end": 656,
+      "why": "技能追击"
+    },
+    {
+      "i": 0,
+      "clip": "Triad",
+      "n": 117,
+      "d": 72,
+      "title": "三连斩",
+      "rank": 1,
+      "hits": [
+        [
+          24,
+          1820
+        ],
+        [
+          46,
+          2260
+        ],
+        [
+          82,
+          3530
+        ]
+      ],
+      "start": 594,
+      "end": 666,
+      "why": "近身压制"
+    },
+    {
+      "i": 3,
+      "clip": "Tricut",
+      "n": 54,
+      "d": 33,
+      "title": "月牙三切",
+      "rank": 1,
+      "hits": [
+        [
+          8,
+          1400
+        ],
+        [
+          17,
+          1680
+        ],
+        [
+          35,
+          2070
+        ]
+      ],
+      "start": 630,
+      "end": 663,
+      "why": "近身压制"
+    },
+    {
+      "i": 2,
+      "clip": "Barrage",
+      "n": 60,
+      "d": 38,
+      "title": "穿林连矢",
+      "rank": 1,
+      "hits": [
+        [
+          19,
+          1180
+        ],
+        [
+          33,
+          1630
+        ],
+        [
+          54,
+          2550
+        ]
+      ],
+      "start": 651,
+      "end": 689,
+      "why": "远程掩护"
+    },
+    {
+      "i": 1,
+      "clip": "Blink",
+      "n": 22,
+      "d": 15,
+      "title": "星隙",
+      "rank": 1,
+      "hits": [],
+      "start": 667,
+      "end": 682,
+      "why": "星隙脱身"
+    },
+    {
+      "i": 3,
+      "clip": "Shift",
+      "n": 18,
+      "d": 13,
+      "title": "换影",
+      "rank": 1,
+      "hits": [],
+      "start": 667,
+      "end": 680,
+      "why": "换影避险"
+    },
+    {
+      "i": 3,
+      "clip": "Tricut",
+      "n": 54,
+      "d": 33,
+      "title": "月牙三切",
+      "rank": 1,
+      "hits": [
+        [
+          8,
+          1400
+        ],
+        [
+          17,
+          1680
+        ],
+        [
+          35,
+          2070
+        ]
+      ],
+      "start": 699,
+      "end": 732,
+      "why": "协攻标记"
+    },
+    {
+      "i": 1,
+      "clip": "RunCast",
+      "n": 72,
+      "d": 45,
+      "title": "移动施法",
+      "rank": 1,
+      "hits": [
+        [
+          22,
+          1240
+        ],
+        [
+          39,
+          1510
+        ],
+        [
+          63,
+          2720
+        ]
+      ],
+      "start": 704,
+      "end": 749,
+      "why": "移动牵制"
+    },
+    {
+      "i": 0,
+      "clip": "Triad",
+      "n": 117,
+      "d": 72,
+      "title": "三连斩",
+      "rank": 1,
+      "hits": [
+        [
+          24,
+          1820
+        ],
+        [
+          46,
+          2260
+        ],
+        [
+          82,
+          3530
+        ]
+      ],
+      "start": 706,
+      "end": 778,
+      "why": "近身压制"
+    },
+    {
+      "i": 2,
+      "clip": "Barrage",
+      "n": 60,
+      "d": 38,
+      "title": "穿林连矢",
+      "rank": 1,
+      "hits": [
+        [
+          19,
+          1180
+        ],
+        [
+          33,
+          1630
+        ],
+        [
+          54,
+          2550
+        ]
+      ],
+      "start": 711,
+      "end": 749,
+      "why": "远程掩护"
+    },
+    {
+      "i": 3,
+      "clip": "Tricut",
+      "n": 54,
+      "d": 33,
+      "title": "月牙三切",
+      "rank": 1,
+      "hits": [
+        [
+          8,
+          1400
+        ],
+        [
+          17,
+          1680
+        ],
+        [
+          35,
+          2070
+        ]
+      ],
+      "start": 752,
+      "end": 785,
+      "why": "近身压制"
+    },
+    {
+      "i": 2,
+      "clip": "Falcon",
+      "n": 84,
+      "d": 57,
+      "title": "猎隼破空",
+      "rank": 2,
+      "hits": [
+        [
+          54,
+          11670
+        ]
+      ],
+      "start": 766,
+      "end": 791,
+      "why": "反击窗口"
+    },
+    {
+      "i": 1,
+      "clip": "Nova",
+      "n": 108,
+      "d": 70,
+      "title": "坠星天幕",
+      "rank": 2,
+      "hits": [
+        [
+          78,
+          15950
+        ]
+      ],
+      "start": 769,
+      "end": 791,
+      "why": "反击窗口"
+    },
+    {
+      "i": 1,
+      "clip": "Gate",
+      "n": 144,
+      "d": 108,
+      "title": "星门终焉",
+      "rank": 3,
+      "hits": [
+        [
+          68,
+          5210
+        ],
+        [
+          80,
+          5580
+        ],
+        [
+          92,
+          6320
+        ],
+        [
+          112,
+          36880
+        ]
+      ],
+      "start": 802,
+      "end": 866,
+      "why": "抓住硬直"
+    }
+  ],
+  "finish": {
+    "t": 965,
+    "B": [
+      -5,
+      3.064588100821659
+    ],
+    "face": -0.5630141863211856,
+    "alt": 0,
+    "focus": 1,
+    "intent": "打断奥义",
+    "ward": 0,
+    "health": 90977,
+    "stagger": 296,
+    "party": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "energy": [
+      100,
+      17.896000000000004,
+      100,
+      100
+    ],
+    "pos": [
+      [
+        -5.643249928366224,
+        -0.8781973670216771
+      ],
+      [
+        -7.578406500210681,
+        3.7954915962786915
+      ],
+      [
+        3.835171160101239,
+        0.7687972845200401
+      ],
+      [
+        -4.173781328466334,
+        0.4294948726990546
+      ]
+    ],
+    "guard": false,
+    "jumps": [
+      271,
+      463,
+      458,
+      457
+    ],
+    "why": [
+      "倒地",
+      "倒地",
+      "倒地",
+      "倒地"
+    ],
+    "active": [],
+    "flash": 0,
+    "damage": []
+  },
+  "clips": [
+    "Scene",
+    "Scene",
+    "Scene",
+    "Scene"
+  ]
+}
