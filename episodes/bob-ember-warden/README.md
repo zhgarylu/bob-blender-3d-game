@@ -1,5 +1,7 @@
 # 烬角 · 双刃重卫
 
+[重甲战士 · 烬角 V1](https://github.com/zhgarylu/bob-blender-3d-game/releases/download/v1.0.0/01-Emberhorn-V1.mp4) · [全套视频和本地恢复](../../videos/README.md)
+
 这是一名原创的 Q 版战士。头盔、分层肩甲、护手和双刃斧由 Bob 脚本构建。Blender 对边角、比例、骨骼层级和动作做了二次处理。建模与动作全程本地完成，没有使用 Tripo、动捕或 Mixamo 动作。
 
 ## 查看效果

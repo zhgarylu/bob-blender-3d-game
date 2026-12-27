@@ -1,5 +1,7 @@
 # 青翎 · 疾风弓手　Qingling 01
 
+[疾风弓手 · 青翎](https://github.com/zhgarylu/bob-blender-3d-game/releases/download/v1.0.0/04-Qingling.mp4) · [全套视频和本地恢复](../../videos/README.md)
+
 烬角小队第 03 位角色　｜　2026-12-27　｜　Bob + Blender + Three.js
 
 在 deliver 中打开 Qingling.mp4 查看有声演示。Qingling.html 是内嵌模型和音效的单文件播放器，用支持 WebGL 2 的浏览器打开。动作、角度、特效和线框可以切换。默认静音，M 开关声音，H 隐藏界面，空格暂停，方向键前后逐帧。点击「猎隼破空」，关特效，转到侧面，用 0.25× 查看拉距、松弦与落地。

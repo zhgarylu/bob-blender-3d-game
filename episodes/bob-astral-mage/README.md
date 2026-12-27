@@ -1,5 +1,7 @@
 # 星璃 · 星陨法师　Asteria 01
 
+[星陨法师 · 星璃](https://github.com/zhgarylu/bob-blender-3d-game/releases/download/v1.0.0/03-Asteria.mp4) · [全套视频和本地恢复](../../videos/README.md)
+
 2026-12-27　｜　烬角小队 · 角色 02　｜　角色与动作展示
 
 从 deliver/Asteria.mp4 看完整演示。打开 deliver/Asteria.html 可自由转动镜头、缩放、选动作、切换视角、线框和特效。M 开关声音，默认静音。H 隐藏界面，空格暂停，左右键逐帧。网页为自包含文件，需 WebGL 2。

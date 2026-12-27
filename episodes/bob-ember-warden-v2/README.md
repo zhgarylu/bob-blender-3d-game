@@ -1,5 +1,7 @@
 # 烬角 V2 · 霜焰重卫
 
+[重甲战士 · 烬角 V2](https://github.com/zhgarylu/bob-blender-3d-game/releases/download/v1.0.0/02-Emberhorn-V2.mp4) · [全套视频和本地恢复](../../videos/README.md)
+
 直接打开 deliver/Emberhorn.mp4 看 9.4 秒双技能有声预览。用支持 WebGL 2 的浏览器打开 deliver/Emberhorn.html 可切换四个动作、视角、逐帧和慢放。网页默认静音，M 切换音效，H 隐藏界面，空格暂停，左右键逐帧。点「特效」可看原始动作。网页中的视角可以自由拖动，影片另设摄影机运动。
 
 ## 角色

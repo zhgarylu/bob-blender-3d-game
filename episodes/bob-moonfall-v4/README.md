@@ -1,5 +1,7 @@
 # 蚀日王庭 V4 · 自主战斗
 
+[自主战斗 V4 · 上下同步对照](https://github.com/zhgarylu/bob-blender-3d-game/releases/download/v1.0.0/09-Moonfall-V4-Compare.mp4) · [自主战斗 V4 · 12 号局](https://github.com/zhgarylu/bob-blender-3d-game/releases/download/v1.0.0/09-Moonfall-V4-Seed12.mp4) · [自主战斗 V4 · 17 号局](https://github.com/zhgarylu/bob-blender-3d-game/releases/download/v1.0.0/09-Moonfall-V4-Seed17.mp4) · [全套视频和本地恢复](../../videos/README.md)
+
 打开 [Moonfall.html](deliver/Moonfall.html)，鼠标移动显示控制条。文件已内嵌四份角色 GLB、动作音效、场景、战斗逻辑和播放器，支持 WebGL2 的桌面浏览器可以离线打开。
 
 - **再战一局** 随机换种子并重新模拟。没有指定种子时，直接打开文件也会随机开局。
