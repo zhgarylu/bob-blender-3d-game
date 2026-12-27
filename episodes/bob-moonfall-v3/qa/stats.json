@@ -1,0 +1,184 @@
+{
+  "stats": [
+    {
+      "name": "烬角",
+      "distance": 73.43,
+      "moving": 843,
+      "run": 391,
+      "contact": 19,
+      "combo": 12,
+      "hp": 22
+    },
+    {
+      "name": "星璃",
+      "distance": 81.91,
+      "moving": 682,
+      "run": 427,
+      "contact": 26,
+      "combo": 5,
+      "hp": 100
+    },
+    {
+      "name": "青翎",
+      "distance": 72,
+      "moving": 587,
+      "run": 504,
+      "contact": 26,
+      "combo": 3,
+      "hp": 100
+    },
+    {
+      "name": "蚀月",
+      "distance": 88.51,
+      "moving": 919,
+      "run": 575,
+      "contact": 32,
+      "combo": 11,
+      "hp": 45
+    }
+  ],
+  "phases": [
+    {
+      "name": "断岩横扫",
+      "t": 69,
+      "target": "烬角",
+      "shift": 0.35,
+      "distFromBoss": 3.384,
+      "hit": [
+        [
+          "烬角",
+          12
+        ],
+        [
+          "蚀月",
+          12
+        ]
+      ]
+    },
+    {
+      "name": "锁魂追撞",
+      "t": 127,
+      "target": "星璃",
+      "shift": 3.059,
+      "distFromBoss": 3.733,
+      "hit": []
+    },
+    {
+      "name": "裂地反击",
+      "t": 171,
+      "target": "蚀月",
+      "shift": 0.937,
+      "distFromBoss": 3.308,
+      "hit": [
+        [
+          "蚀月",
+          13
+        ]
+      ]
+    },
+    {
+      "name": "坠天震击",
+      "t": 225,
+      "target": "青翎",
+      "shift": 4.55,
+      "distFromBoss": 4.55,
+      "hit": [
+        [
+          "烬角",
+          23
+        ]
+      ]
+    },
+    {
+      "name": "赤焰震波",
+      "t": 268,
+      "target": "烬角",
+      "shift": 0.776,
+      "distFromBoss": 2.865,
+      "hit": [
+        [
+          "烬角",
+          0
+        ],
+        [
+          "蚀月",
+          14
+        ],
+        [
+          "青翎",
+          0
+        ]
+      ]
+    },
+    {
+      "name": "陨火点名",
+      "t": 350,
+      "target": "星璃",
+      "shift": 3.485,
+      "distFromBoss": 10.212,
+      "hit": []
+    },
+    {
+      "name": "怒角冲锋",
+      "t": 462,
+      "target": "烬角",
+      "shift": 0.381,
+      "distFromBoss": 2.342,
+      "hit": [
+        [
+          "烬角",
+          4
+        ]
+      ]
+    },
+    {
+      "name": "六翼飞刃",
+      "t": 608,
+      "target": "青翎",
+      "shift": 3.811,
+      "distFromBoss": 8.07,
+      "hit": [
+        [
+          "蚀月",
+          16
+        ]
+      ]
+    },
+    {
+      "name": "坠天震击",
+      "t": 752,
+      "target": "星璃",
+      "shift": 4.449,
+      "distFromBoss": 5.251,
+      "hit": [
+        [
+          "烬角",
+          25
+        ]
+      ]
+    },
+    {
+      "name": "断岩横扫",
+      "t": 873,
+      "target": "烬角",
+      "shift": 2.094,
+      "distFromBoss": 3.62,
+      "hit": [
+        [
+          "烬角",
+          14
+        ]
+      ]
+    },
+    {
+      "name": "日蚀灭界",
+      "t": 985,
+      "target": "烬角",
+      "shift": 0.459,
+      "distFromBoss": 4.206,
+      "hit": []
+    }
+  ],
+  "multi": 638,
+  "combo": 31
+}

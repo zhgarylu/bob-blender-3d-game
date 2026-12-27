@@ -1,0 +1,6 @@
+const fs=require('fs')
+require(require.resolve('esbuild',{paths:[__dirname,__dirname+'/../../..']})).buildSync({entryPoints:['src/raid.js'],bundle:true,platform:'node',format:'cjs',outfile:'work/raid.cjs',nodePaths:['../../node_modules']})
+const r=require('../work/raid.cjs')
+console.log(r.events.length,r.events.filter(e=>e.kill||e.break),r.enemy.map(e=>[e.kind,e.t,e.i,e.loss]),r.history.at(-1))
+for(let t of [405,406,977,978])console.log(t,r.events.filter(e=>e.t<=t).reduce((a,b)=>a+b.power,0))
+fs.writeFileSync('work/damage.json',JSON.stringify({hits:r.events,enemy:r.enemy,steps:Array.from({length:r.N},(_,t)=>r.heroes.map((_,i)=>r.evaluate(i,t).v))}))

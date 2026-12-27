@@ -1,0 +1,492 @@
+{
+  "events": [
+    {
+      "t": 68,
+      "power": 1820,
+      "i": 0,
+      "rank": 1,
+      "j": 0,
+      "clip": "Triad",
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 90,
+      "power": 2260,
+      "i": 0,
+      "rank": 1,
+      "j": 1,
+      "clip": "Triad",
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 126,
+      "power": 3530,
+      "i": 0,
+      "rank": 1,
+      "j": 2,
+      "clip": "Triad",
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 156,
+      "power": 1240,
+      "i": 1,
+      "rank": 1,
+      "j": 0,
+      "clip": "Triad",
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 173,
+      "power": 1510,
+      "i": 1,
+      "rank": 1,
+      "j": 1,
+      "clip": "Triad",
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 197,
+      "power": 2720,
+      "i": 1,
+      "rank": 1,
+      "j": 2,
+      "clip": "Triad",
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 220,
+      "power": 1180,
+      "i": 2,
+      "rank": 1,
+      "j": 0,
+      "clip": "Barrage",
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 234,
+      "power": 1630,
+      "i": 2,
+      "rank": 1,
+      "j": 1,
+      "clip": "Barrage",
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 255,
+      "power": 2550,
+      "i": 2,
+      "rank": 1,
+      "j": 2,
+      "clip": "Barrage",
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 267,
+      "power": 1400,
+      "i": 3,
+      "rank": 1,
+      "j": 0,
+      "clip": "Tricut",
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 276,
+      "power": 1680,
+      "i": 3,
+      "rank": 1,
+      "j": 1,
+      "clip": "Tricut",
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 294,
+      "power": 2070,
+      "i": 3,
+      "rank": 1,
+      "j": 2,
+      "clip": "Tricut",
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 433,
+      "power": 12490,
+      "i": 0,
+      "rank": 2,
+      "j": 0,
+      "clip": "Vault",
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 517,
+      "power": 11670,
+      "i": 2,
+      "rank": 2,
+      "j": 0,
+      "clip": "Falcon",
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 568,
+      "power": 2670,
+      "i": 3,
+      "rank": 2,
+      "j": 0,
+      "clip": "Hunt",
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 582,
+      "power": 2780,
+      "i": 3,
+      "rank": 2,
+      "j": 1,
+      "clip": "Hunt",
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 605,
+      "power": 7820,
+      "i": 3,
+      "rank": 2,
+      "j": 2,
+      "clip": "Hunt",
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 708,
+      "power": 15950,
+      "i": 1,
+      "rank": 2,
+      "j": 0,
+      "clip": "Nova",
+      "break": true,
+      "kill": false
+    },
+    {
+      "t": 760,
+      "power": 1240,
+      "i": 1,
+      "rank": 1,
+      "j": 0,
+      "clip": "RunCast",
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 777,
+      "power": 1510,
+      "i": 1,
+      "rank": 1,
+      "j": 1,
+      "clip": "RunCast",
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 801,
+      "power": 2720,
+      "i": 1,
+      "rank": 1,
+      "j": 2,
+      "clip": "RunCast",
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 857,
+      "power": 4790,
+      "i": 0,
+      "rank": 3,
+      "j": 0,
+      "clip": "Rift",
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 883,
+      "power": 5980,
+      "i": 0,
+      "rank": 3,
+      "j": 1,
+      "clip": "Rift",
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 901,
+      "power": 15780,
+      "i": 0,
+      "rank": 3,
+      "j": 2,
+      "clip": "Rift",
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 912,
+      "power": 6130,
+      "i": 0,
+      "rank": 3,
+      "j": 3,
+      "clip": "Rift",
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 1003,
+      "power": 5870,
+      "i": 2,
+      "rank": 3,
+      "j": 0,
+      "clip": "Tempest",
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 1015,
+      "power": 6220,
+      "i": 2,
+      "rank": 3,
+      "j": 1,
+      "clip": "Tempest",
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 1027,
+      "power": 6980,
+      "i": 2,
+      "rank": 3,
+      "j": 2,
+      "clip": "Tempest",
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 1040,
+      "power": 15060,
+      "i": 2,
+      "rank": 3,
+      "j": 3,
+      "clip": "Tempest",
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 1103,
+      "power": 3306,
+      "i": 3,
+      "rank": 3,
+      "j": 0,
+      "clip": "Mirage",
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 1111,
+      "power": 3418,
+      "i": 3,
+      "rank": 3,
+      "j": 1,
+      "clip": "Mirage",
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 1119,
+      "power": 3530,
+      "i": 3,
+      "rank": 3,
+      "j": 2,
+      "clip": "Mirage",
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 1127,
+      "power": 3642,
+      "i": 3,
+      "rank": 3,
+      "j": 3,
+      "clip": "Mirage",
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 1135,
+      "power": 3754,
+      "i": 3,
+      "rank": 3,
+      "j": 4,
+      "clip": "Mirage",
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 1143,
+      "power": 3866,
+      "i": 3,
+      "rank": 3,
+      "j": 5,
+      "clip": "Mirage",
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 1151,
+      "power": 3978,
+      "i": 3,
+      "rank": 3,
+      "j": 6,
+      "clip": "Mirage",
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 1172,
+      "power": 16980,
+      "i": 3,
+      "rank": 3,
+      "j": 7,
+      "clip": "Mirage",
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 1278,
+      "power": 5210,
+      "i": 1,
+      "rank": 3,
+      "j": 0,
+      "clip": "Gate",
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 1290,
+      "power": 5580,
+      "i": 1,
+      "rank": 3,
+      "j": 1,
+      "clip": "Gate",
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 1302,
+      "power": 6320,
+      "i": 1,
+      "rank": 3,
+      "j": 2,
+      "clip": "Gate",
+      "break": false,
+      "kill": false
+    },
+    {
+      "t": 1322,
+      "power": 36880,
+      "i": 1,
+      "rank": 3,
+      "j": 3,
+      "clip": "Gate",
+      "break": false,
+      "kill": true
+    }
+  ],
+  "enemy": [
+    {
+      "t": 153,
+      "i": 0,
+      "loss": 14
+    },
+    {
+      "t": 347,
+      "i": 0,
+      "loss": 12
+    },
+    {
+      "t": 347,
+      "i": 1,
+      "loss": 0
+    },
+    {
+      "t": 347,
+      "i": 2,
+      "loss": 0
+    },
+    {
+      "t": 347,
+      "i": 3,
+      "loss": 0
+    },
+    {
+      "t": 785,
+      "i": 0,
+      "loss": 24
+    },
+    {
+      "t": 785,
+      "i": 1,
+      "loss": 24
+    },
+    {
+      "t": 785,
+      "i": 2,
+      "loss": 24
+    },
+    {
+      "t": 785,
+      "i": 3,
+      "loss": 24
+    },
+    {
+      "t": 953,
+      "i": 0,
+      "loss": 14
+    },
+    {
+      "t": 1214,
+      "i": 3,
+      "loss": 14
+    }
+  ],
+  "finish": {
+    "t": 1439,
+    "health": 0,
+    "ward": 0,
+    "party": [
+      36,
+      76,
+      76,
+      62
+    ],
+    "streak": 41,
+    "active": [],
+    "flash": 0,
+    "damage": []
+  },
+  "clips": [
+    "Scene",
+    "Scene",
+    "Scene",
+    "Scene"
+  ]
+}

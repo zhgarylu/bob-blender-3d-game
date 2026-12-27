@@ -1,0 +1,102 @@
+[
+  {
+    "name": "Emberhorn",
+    "clips": [
+      "Idle",
+      "Run",
+      "Triad",
+      "Vault",
+      "Rift"
+    ],
+    "label": "霜焰裂界",
+    "ticksPerSecond": 30,
+    "impactFrames": [
+      46,
+      72,
+      90,
+      101
+    ],
+    "targetDistance": 2.98158,
+    "frames": 521,
+    "joints": 20,
+    "maxMM": 0.001038155693891172,
+    "maxDelta": 0.000001498812554179274
+  },
+  {
+    "name": "Asteria",
+    "clips": [
+      "Blink",
+      "Idle",
+      "Nova",
+      "Run",
+      "RunCast",
+      "Triad",
+      "Gate"
+    ],
+    "label": "星门终焉",
+    "ticksPerSecond": 30,
+    "impactFrames": [
+      68,
+      80,
+      92,
+      112
+    ],
+    "targetDistance": 8.59101,
+    "frames": 577,
+    "joints": 23,
+    "maxMM": 0.0005692162786623284,
+    "maxDelta": 0.0000021337764337658882
+  },
+  {
+    "name": "Qingling",
+    "clips": [
+      "Barrage",
+      "Falcon",
+      "Idle",
+      "Run",
+      "Slip",
+      "Tempest"
+    ],
+    "label": "万羽天征",
+    "ticksPerSecond": 30,
+    "impactFrames": [
+      59,
+      71,
+      83,
+      96
+    ],
+    "targetDistance": 9.64372,
+    "frames": 505,
+    "joints": 31,
+    "maxMM": 0.09883839313071742,
+    "maxDelta": 0.000003685249451046424
+  },
+  {
+    "name": "Shiyue",
+    "clips": [
+      "Hunt",
+      "Idle",
+      "Run",
+      "Shift",
+      "Tricut",
+      "Mirage"
+    ],
+    "label": "镜月千杀",
+    "ticksPerSecond": 30,
+    "impactFrames": [
+      29,
+      37,
+      45,
+      53,
+      61,
+      69,
+      77,
+      98
+    ],
+    "targetDistance": 3.41124,
+    "frames": 529,
+    "joints": 29,
+    "maxMM": 0.00283660889238105,
+    "maxDelta": 0.00000421611302425795
+  }
+]

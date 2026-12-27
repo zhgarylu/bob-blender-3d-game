@@ -1,0 +1,66 @@
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from 'deliver/Moonfall.mp4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    encoder         : Lavf63.1.101
+  Duration: 00:00:41.00, start: 0.000000, bitrate: 26916 kb/s
+  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709/unknown/unknown, progressive), 1920x1080 [SAR 1:1 DAR 16:9], 26744 kb/s, 30 fps, 30 tbr, 15360 tbn (default)
+    Metadata:
+      handler_name    : VideoHandler
+      encoder         : Lavc63.1.101 libx264
+    Side data:
+      ICC Profile: (456 bytes)
+  Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 162 kb/s (default)
+    Metadata:
+      handler_name    : SoundHandler
+[Parsed_volumedetect_0 @ 0x7635019440] n_samples: 0
+Stream mapping:
+  Stream #0:0 -> #0:0 (h264 (native) -> wrapped_avframe (native))
+  Stream #0:1 -> #0:1 (aac (native) -> pcm_s16le (native))
+Press [q] to stop, [?] for help
+Output #0, null, to 'pipe:':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    encoder         : Lavf63.1.101
+  Stream #0:0(und): Video: wrapped_avframe, yuv420p(tv, bt709/unknown/unknown, progressive), 1500x1521 [SAR 676:675 DAR 80:81], q=2-31, 200 kb/s, 0.67 fps, 0.67 tbn (default)
+    Metadata:
+      encoder         : Lavc63.1.101 wrapped_avframe
+      handler_name    : VideoHandler
+    Side data:
+      ICC Profile: (456 bytes)
+  Stream #0:1(und): Audio: pcm_s16le, 48000 Hz, stereo, s16, 1536 kb/s (default)
+    Metadata:
+      encoder         : Lavc63.1.101 pcm_s16le
+      handler_name    : SoundHandler
+frame=    1 fps=0.1 q=-0.0 size=N/A time=00:00:00.14 bitrate=N/A speed=0.014x elapsed=0:00:10.63    
+frame=    1 fps=0.1 q=-0.0 size=N/A time=00:00:00.14 bitrate=N/A speed=0.0134x elapsed=0:00:11.14    
+frame=    1 fps=0.1 q=-0.0 size=N/A time=00:00:00.14 bitrate=N/A speed=0.0128x elapsed=0:00:11.65    
+frame=    1 fps=0.1 q=-0.0 size=N/A time=00:00:00.14 bitrate=N/A speed=0.0123x elapsed=0:00:12.16    
+frame=    1 fps=0.1 q=-0.0 size=N/A time=00:00:00.14 bitrate=N/A speed=0.0118x elapsed=0:00:12.66    
+frame=    1 fps=0.1 q=-0.0 size=N/A time=00:00:00.14 bitrate=N/A speed=0.0113x elapsed=0:00:13.16    
+frame=    1 fps=0.1 q=-0.0 size=N/A time=00:00:00.14 bitrate=N/A speed=0.0109x elapsed=0:00:13.67    
+frame=    1 fps=0.1 q=-0.0 size=N/A time=00:00:00.14 bitrate=N/A speed=0.0105x elapsed=0:00:14.18    
+frame=    1 fps=0.1 q=-0.0 size=N/A time=00:00:00.14 bitrate=N/A speed=0.0102x elapsed=0:00:14.69    
+frame=    1 fps=0.1 q=-0.0 size=N/A time=00:00:00.14 bitrate=N/A speed=0.00983x elapsed=0:00:15.19    
+frame=    1 fps=0.1 q=-0.0 size=N/A time=00:00:00.14 bitrate=N/A speed=0.00951x elapsed=0:00:15.70    
+frame=    1 fps=0.1 q=-0.0 size=N/A time=00:00:00.14 bitrate=N/A speed=0.00922x elapsed=0:00:16.20    
+frame=    1 fps=0.1 q=-0.0 size=N/A time=00:00:00.14 bitrate=N/A speed=0.00894x elapsed=0:00:16.71    
+frame=    1 fps=0.1 q=-0.0 size=N/A time=00:00:00.14 bitrate=N/A speed=0.00867x elapsed=0:00:17.22    
+frame=    1 fps=0.1 q=-0.0 size=N/A time=00:00:00.14 bitrate=N/A speed=0.00842x elapsed=0:00:17.72    
+frame=    1 fps=0.1 q=-0.0 size=N/A time=00:00:00.14 bitrate=N/A speed=0.00819x elapsed=0:00:18.23    
+frame=    1 fps=0.1 q=-0.0 size=N/A time=00:00:00.14 bitrate=N/A speed=0.00796x elapsed=0:00:18.75    
+frame=    1 fps=0.1 q=-0.0 size=N/A time=00:00:00.14 bitrate=N/A speed=0.00774x elapsed=0:00:19.29    
+frame=    1 fps=0.1 q=-0.0 size=N/A time=00:00:00.14 bitrate=N/A speed=0.00754x elapsed=0:00:19.80    
+frame=    1 fps=0.0 q=-0.0 size=N/A time=00:00:00.14 bitrate=N/A speed=0.00735x elapsed=0:00:20.30    
+frame=    1 fps=0.0 q=-0.0 size=N/A time=00:00:00.14 bitrate=N/A speed=0.00718x elapsed=0:00:20.80    
+[Parsed_volumedetect_0 @ 0x7635019c80] n_samples: 3936000
+[Parsed_volumedetect_0 @ 0x7635019c80] mean_volume: -15.4 dB
+[Parsed_volumedetect_0 @ 0x7635019c80] max_volume: -0.9 dB
+[Parsed_volumedetect_0 @ 0x7635019c80] histogram_0db: 2
+[Parsed_volumedetect_0 @ 0x7635019c80] histogram_1db: 744
+[Parsed_volumedetect_0 @ 0x7635019c80] histogram_2db: 6607
+[out#0/null @ 0x7635018300] video:1KiB audio:7688KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+frame=    2 fps=0.1 q=-0.0 Lsize=N/A time=00:00:41.00 bitrate=N/A speed=1.93x elapsed=0:00:21.29    
