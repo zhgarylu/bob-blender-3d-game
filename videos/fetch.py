@@ -1,10 +1,21 @@
 """Restore the selected original release assets to their episode directories."""
 from pathlib import Path
 from urllib.request import urlopen, Request
-import argparse, json, hashlib, tempfile, shutil, sys
+import argparse, json, hashlib, tempfile, shutil, sys, ssl, os
 ROOT = Path(__file__).resolve().parents[1]
 URL = "https://github.com/zhgarylu/bob-blender-3d-game/releases/download/v1.0.0/"
 assets = json.loads((ROOT / "videos/manifest.json").read_text(encoding="utf-8"))
+
+def download_context():
+    # Some macOS Python.org installations have no OpenSSL trust store symlink.
+    # Respect explicit CA settings and keep certificate and hostname checks enabled.
+    paths = ssl.get_default_verify_paths()
+    system_ca = Path("/etc/ssl/cert.pem")
+    if (sys.platform == "darwin" and not paths.cafile and not paths.capath
+            and "SSL_CERT_FILE" not in os.environ and "SSL_CERT_DIR" not in os.environ
+            and system_ca.is_file()):
+        return ssl.create_default_context(cafile=str(system_ca))
+    return ssl.create_default_context()
 
 def check(path, row):
     if path.stat().st_size != row["size"]:
@@ -24,7 +35,7 @@ def fetch(row, verify):
     with tempfile.TemporaryDirectory(dir=path.parent) as tmp:
         data = Path(tmp) / "video"
         req = Request(URL + row["name"], headers={"User-Agent": "Moonfall-archive/1.0"})
-        with urlopen(req, timeout=180) as src, data.open("wb") as out:
+        with urlopen(req, timeout=180, context=download_context()) as src, data.open("wb") as out:
             shutil.copyfileobj(src, out, 1024*1024)
         if not check(data, row):
             raise ValueError("Release file failed SHA-256 verification")
