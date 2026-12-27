@@ -1,0 +1,22 @@
+<!doctype html><html lang="zh"><meta charset="utf-8"><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><title>烬角小队 · 蚀日王庭 · 自主战斗 V4</title>
+<style>
+*{box-sizing:border-box;font-variant-numeric:tabular-nums}body{margin:0;background:#070915;color:#ffefce;display:grid;place-items:center;height:100dvh;overflow:hidden;font:14px system-ui}main{width:min(100vw,177.7778dvh);aspect-ratio:16/9;position:relative}canvas{width:100%;height:100%;position:absolute;inset:0;touch-action:none}#hud{pointer-events:none}footer{position:absolute;bottom:0;display:flex;align-items:center;width:100%;background:#080b18ea;padding:9px;gap:7px;transition:.25s;opacity:1}footer.hide,body.clean footer{opacity:0;pointer-events:none}button,select{border:1px solid #ebcc8d44;background:#19182c;color:#ffedc1;border-radius:4px;font:inherit;padding:5px 9px;cursor:pointer}button:hover{background:#513535}input{min-width:20px;flex:1;accent-color:#f2cc81}#load{position:fixed;inset:45% 0 0;text-align:center;letter-spacing:.18em;pointer-events:none}@media(max-width:800px){footer{padding:3px;gap:3px;font-size:11px}button,select{padding:3px}#time{display:none}select{max-width:18%}}
+#new{background:#efc98b;color:#241a16;font-weight:bold}#seed{flex:none;width:6.8em;background:#0f1022;color:#ffedc1;border:1px solid #e5bd7455;border-radius:4px;padding:6px;text-align:center}footer:focus-within:has(#seed:focus){opacity:1;pointer-events:auto}@media(max-width:710px){footer{flex-wrap:wrap}#seek{flex-basis:90%;order:-1}#same{font-size:10px}}
+
+ .ui,footer,#load{display:none!important}html,body{background:#080e17!important;overflow:hidden;margin:0}
+ canvas{touch-action:none}#arena{width:min(100vw,177.77778dvh)}
+ </style><main id="arena"><canvas id="game"></canvas><canvas id="hud"></canvas><footer><button id="new">再战一局</button><input id="seed" type="text" aria-label="战局种子" inputmode="numeric" maxlength="9"><button id="same">按种子开局</button><button id="play">暂停</button><select id="chapter"></select><input id="seek" type="range" min="0" max="1" step="1" value="0"><span id="time"></span><button id="speed">1×</button><button id="cam">跟拍</button><button id="sound">静音</button><button id="full">全屏</button></footer></main><div id="load">蚀日王庭　·　集结中</div><audio id="audio" ></audio><script type="module">
+  try{
+   if(!document.createElement('canvas').getContext('webgl2'))throw Error('WebGL2')
+   const all=[{"name":"ember-5b8580e6.bin","lengths":[2619712,76844,374444,345644]},{"name":"aster-37d4d0dd.bin","lengths":[3059524,76844,230444,345644,70444,230444]},{"name":"gale-396f3c5a.bin","lengths":[3020904,76844,192044,268844,64044]},{"name":"moon-c935f59d.bin","lengths":[2735576,76844,172844,288044,57644]}]
+   async function getPack({name,lengths}){
+     const req=await fetch(name)
+     if(!req.ok)throw Error(req.status)
+     const data=new Uint8Array(await new Response(req.body.pipeThrough(new DecompressionStream('gzip'))).arrayBuffer())
+     let offset=0
+     return lengths.map(n=>data.slice(offset,offset+=n))
+   }
+   window.pack=await Promise.all(all.map(getPack))
+   await import('./raid-HCGRQ4NF.js')
+  }catch(e){window.loadFailure=String(e);console.error(e)}
+ </script></html>

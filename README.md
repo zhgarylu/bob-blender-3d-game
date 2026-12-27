@@ -2,11 +2,19 @@
 
 一支 Q 版四人小队的制作实录。从 Bob 参数建模、Blender 骨架与武器约束，到 Three.js 技能特效、荒神追击与自主战斗。仓库保留了 **5 套角色工程、4 个团战版本、9 个离线播放器和 14 个视频文件**。
 
+## [直接在线体验 · 蚀日王庭](https://zhgarylu.github.io/bob-blender-3d-game/)
+
+点击头像切换角色，拖动模型旋转视角。选好招式后，关掉特效，用方向键逐帧看武器与手的接触。右上角的链接按钮可分享当前动作或战局。
+
+[烬角 · 腾空旋斩](https://zhgarylu.github.io/bob-blender-3d-game/#ember/3) · [星璃](https://zhgarylu.github.io/bob-blender-3d-game/#aster/3) · [青翎](https://zhgarylu.github.io/bob-blender-3d-game/#gale/3) · [蚀月](https://zhgarylu.github.io/bob-blender-3d-game/#moon/3) ｜ [AI 讨伐战 12 号](https://zhgarylu.github.io/bob-blender-3d-game/#raid/12) · [17 号](https://zhgarylu.github.io/bob-blender-3d-game/#raid/17)
+
+页面按需加载，无需安装。手机看团战建议横屏。若设备无法启动 3D，页面会显示对应实录，团战备用视频固定为 12 号局。[网页构建与测试](site/README.md)
+
 **[看两局同步对照](https://github.com/zhgarylu/bob-blender-3d-game/releases/download/v1.0.0/09-Moonfall-V4-Compare.mp4)** · [下载 V4 离线播放器](https://github.com/zhgarylu/bob-blender-3d-game/raw/refs/heads/main/episodes/bob-moonfall-v4/deliver/Moonfall.html) · [全部视频](videos/README.md) · [制作手册](workflows/bob-blender/README.md) · [从单人到团战](workflows/bob-blender/团战与自主决策.md)
 
 [![烬角、青翎、蚀月、星璃的四个奥义近景，取自 V3](episodes/bob-moonfall-v3/deliver/Ultimate.jpg)](https://github.com/zhgarylu/bob-blender-3d-game/releases/tag/v1.0.0)
 
-## 先看一场战斗
+## 离线回放与战局对照
 
 下载上面的 HTML 文件，用支持 WebGL 2 的桌面浏览器直接打开。模型、音效、决策和场景已内嵌，无需服务器或 API 密钥。移动鼠标调出底栏，点「再战一局」随机换种子，或填入下表编号，点「按种子开局」。M 开声音，C 切换机位，空格暂停，左右键逐帧，H 隐藏界面。
 

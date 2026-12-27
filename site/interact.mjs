@@ -1,0 +1,50 @@
+import assert from 'node:assert/strict'
+export default async function(p,origin,dir,mode){
+ const snap=async name=>{await p.waitForTimeout(220);await p.screenshot({path:dir+name+'.jpg',quality:88})}
+ const ready=async()=>{await p.waitForSelector('#loading[hidden]',{state:'attached',timeout:65000});assert(await p.locator('#fallback').isHidden())}
+ await p.setViewportSize({width:1440,height:860})
+ await p.goto(origin)
+ await ready()
+ await snap('main')
+ console.log('Loaded',await p.title())
+ await p.setViewportSize({width:390,height:844});await snap('phone')
+ await p.setViewportSize({width:1366,height:768})
+ for(let [i,role] of ['ember','aster','gale','moon'].entries()){
+  if(i)await p.locator('#roster button').nth(i).click()
+  await ready()
+  let actions=p.locator('#moves button')
+  assert.equal(await actions.count(),[4,6,5,5][i])
+  for(let j=0;j<await actions.count();j++){
+   await actions.nth(j).click()
+   await p.waitForTimeout(120)
+   assert.equal(await actions.nth(j).getAttribute('aria-pressed'),'true')
+  }
+  await actions.nth(3).click()
+  await p.locator('#seek').evaluate((x,i)=>{x.value=[44,70,37,37][i];x.dispatchEvent(new Event('input'))},i)
+  await snap(role)
+  for(let b of ['wire','fx','spin','view','mute','mute','prev','next'])await p.click('#'+b)
+  console.log('Role OK',role)
+ }
+ await p.click('#battle');await ready();await snap('raid')
+ const seed=()=>p.locator('#seed').inputValue()
+ assert.equal(await seed(),'12')
+ await p.click('[data-seed="17"]');await ready();assert.equal(await seed(),'17')
+ await p.setViewportSize({width:390,height:844});await snap('phone-ai')
+ await p.click('#new');await ready();assert(+await seed()>=100000)
+ await p.fill('#seed','12');await p.click('#choose button');await ready();assert.equal(await seed(),'12')
+ await p.click('#cam');await p.click('#speed')
+ await p.setViewportSize({width:844,height:390});await snap('landscape')
+ console.log('AI OK',p.url())
+ await p.setViewportSize({width:1280,height:800})
+ await p.goto(origin+'#gale/3')
+ await ready()
+ assert.equal(await p.locator('#moves button').nth(3).getAttribute('aria-pressed'),'true')
+ await p.addInitScript(()=>{HTMLCanvasElement.prototype.getContext=()=>null})
+ await p.reload()
+ await p.waitForSelector('#fallback video',{state:'visible'})
+ await p.waitForFunction(()=>document.querySelector('video').readyState>=2)
+ await p.click('#roster button:last-child')
+ await p.waitForFunction(()=>document.querySelector('video').src.endsWith('moon.mp4')&&document.querySelector('video').readyState>=2)
+ await snap('fallback')
+ console.log('Video fallback OK')
+}

@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0c111a">
+<title>蚀日王庭 · 烬角小队</title>
+<meta name="description" content="自由查看四位英雄的 20 个 3D 动作，逐帧拆解技能，或让小队自主挑战蚀日荒神。">
+<link rel="icon" href="images/crest.svg">
+<link rel="stylesheet" href="hall.css">
+</head>
+<body>
+<header>
+ <div class="brand"><img src="images/crest.svg" alt=""><div>蚀日王庭<small>MOONFALL</small></div></div>
+ <nav aria-label="演示模式"><button id="gallery"><i data-icon="helm"></i>职业展示</button><button id="battle"><i data-icon="swords"></i>AI 讨伐战</button></nav>
+ <div class="utilities">
+  <button id="mute" title="声音 (M)" aria-label="声音"></button>
+  <button id="share" title="复制当前演示链接" aria-label="复制当前演示链接"><i data-icon="link"></i></button>
+  <a href="https://github.com/zhgarylu/bob-blender-3d-game" target="_blank" rel="noopener" title="GitHub 源码" aria-label="GitHub 源码"><i data-icon="github"></i></a>
+ </div>
+</header>
+<main id="hall">
+ <div id="viewport"></div>
+ <aside class="raid" id="brief"><div><small>蚀日荒神</small><strong id="intent"></strong><span>横屏可放大战场</span></div><div id="squad"></div></aside>
+ <div id="loading" role="status"><img src="images/crest.svg" alt=""><span>正在集结小队</span></div>
+ <div id="fallback" hidden><p>当前设备无法加载 3D 演示，可先观看实录。</p><video controls playsinline preload="none"></video><button id="retry">重试 3D</button></div>
+ <section id="bio" class="solo">
+  <div class="eyebrow"><span id="number"></span><span id="roman"></span></div>
+  <div class="name"><h1></h1><span id="job"></span></div>
+  <p id="story"></p>
+  <div class="section"><span>动作列表</span><b></b><span id="count"></span></div>
+  <div id="moves" aria-label="动作列表"></div>
+ </section>
+ <div id="roster" class="solo" aria-label="切换职业"></div>
+ <div id="tools" class="solo">
+  <button id="view"><i data-icon="view"></i><span>主视角</span></button>
+  <button id="spin"><i data-icon="orbit"></i><span>环绕</span></button>
+  <button id="wire"><i data-icon="cube"></i><span>线框</span></button>
+  <button id="fx"><i data-icon="stars"></i><span>特效</span></button>
+ </div>
+ <div id="hint" class="solo"><i data-icon="mouse"></i><span>拖动旋转　滚轮缩放</span></div>
+ <section id="match" class="raid" aria-label="选择战局">
+  <span class="caption">战局</span>
+  <form id="choose"><input id="seed" inputmode="numeric" maxlength="9" pattern="[0-9]{1,9}" aria-label="战局种子" required><button title="按种子开局" aria-label="按种子开局"><i data-icon="enter"></i></button></form>
+  <button data-seed="12">12 号局</button><button data-seed="17">17 号局</button>
+  <button id="new"><i data-icon="shuffle"></i>再战一局</button>
+  <select id="chapter" aria-label="战斗事件"></select><button id="cam"><i data-icon="view"></i><span>跟拍</span></button>
+ </section>
+</main>
+<footer id="transport">
+ <button id="prev" aria-label="上一帧" title="上一帧 (←)"><i data-icon="prev"></i></button>
+ <button id="play" aria-label="播放或暂停" title="播放或暂停 (空格)"></button>
+ <button id="next" aria-label="下一帧" title="下一帧 (→)"><i data-icon="next"></i></button>
+ <div id="track"><input type="range" id="seek" min="0" max="96" step=".01" value="0" aria-label="播放进度"></div>
+ <output id="clock">0 / 96 帧</output>
+ <button id="speed" title="切换速度">1×</button>
+ <button id="full" aria-label="全屏" title="全屏"><i data-icon="full"></i></button>
+</footer>
+<div id="note" role="status" hidden></div>
+<noscript>请开启 JavaScript 后体验实时 3D 演示。</noscript>
+<script src="hall.js" type="module"></script>
+</body></html>

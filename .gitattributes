@@ -7,3 +7,5 @@
 *.jpg binary
 episodes/*/deliver/*.html binary linguist-generated=true
 episodes/*/work/** linguist-generated=true
+docs/app/*.js binary linguist-generated=true
+docs/app/*.html linguist-generated=true
