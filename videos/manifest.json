@@ -1,0 +1,128 @@
+[
+  {
+    "path": "episodes/bob-ember-warden/deliver/Emberhorn.mp4",
+    "name": "01-Emberhorn-V1.mp4",
+    "size": 9414594,
+    "sha256": "3f54741db28a7dbcf3d53681ce9229fce5daf58986c69ccbfd8128232c101f9e",
+    "seconds": 10.566667,
+    "width": 1280,
+    "height": 960
+  },
+  {
+    "path": "episodes/bob-ember-warden-v2/deliver/Emberhorn.mp4",
+    "name": "02-Emberhorn-V2.mp4",
+    "size": 9304301,
+    "sha256": "6f9e559d2669d7826ba279dc0af600f3c9a79206c8111f655c86d50e70ce198f",
+    "seconds": 9.4,
+    "width": 1152,
+    "height": 864
+  },
+  {
+    "path": "episodes/bob-astral-mage/deliver/Asteria.mp4",
+    "name": "03-Asteria.mp4",
+    "size": 23297849,
+    "sha256": "744659e98cb3248c670804c7fd14ca068bda774fe224d619b6aedc042cd403e1",
+    "seconds": 12.133333,
+    "width": 1920,
+    "height": 1080
+  },
+  {
+    "path": "episodes/bob-gale-archer/deliver/Qingling.mp4",
+    "name": "04-Qingling.mp4",
+    "size": 20724783,
+    "sha256": "75dbb6f3021c4ba7449379bf223bbd0762924627ec85a0eb7f0a045e8222279f",
+    "seconds": 14.666667,
+    "width": 1920,
+    "height": 1080
+  },
+  {
+    "path": "episodes/bob-eclipse/deliver/Shiyue-Clean.mp4",
+    "name": "05-Shiyue-Clean.mp4",
+    "size": 7338972,
+    "sha256": "93665fee1392f414b15f3d6222a5fbb534dd1e9e66cb5b51a55332ca68d8c5fb",
+    "seconds": 6.0,
+    "width": 1920,
+    "height": 1080
+  },
+  {
+    "path": "episodes/bob-eclipse/deliver/Shiyue.mp4",
+    "name": "05-Shiyue.mp4",
+    "size": 27668364,
+    "sha256": "6b55ce9a72659f53b4ee434f44bc01c501e4b05fb5db9c9dc867b0da80785657",
+    "seconds": 15.0,
+    "width": 1920,
+    "height": 1080
+  },
+  {
+    "path": "episodes/bob-moonfall/deliver/Moonfall.mp4",
+    "name": "06-Moonfall-V1.mp4",
+    "size": 137946270,
+    "sha256": "573735f2b2609ad8c59b1284b3eadc24ac68d4dc20f1f0aac3cb4651ea5d2297",
+    "seconds": 41.0,
+    "width": 1920,
+    "height": 1080
+  },
+  {
+    "path": "episodes/bob-moonfall/deliver/Preview.mp4",
+    "name": "06-Moonfall-V1-Preview.mp4",
+    "size": 27613695,
+    "sha256": "15159a784b6c4e48705592fcf2aabbff321f718088328347d480d471903d5960",
+    "seconds": 41.0,
+    "width": 1280,
+    "height": 720
+  },
+  {
+    "path": "episodes/bob-moonfall-v2/deliver/Moonfall.mp4",
+    "name": "07-Moonfall-V2.mp4",
+    "size": 53507158,
+    "sha256": "a4e423367208eaac4d969592a0cfc7d97768547259d4491a780f58acc21553e5",
+    "seconds": 48.0,
+    "width": 1920,
+    "height": 1080
+  },
+  {
+    "path": "episodes/bob-moonfall-v3/deliver/Moonfall.mp4",
+    "name": "08-Moonfall-V3.mp4",
+    "size": 60733286,
+    "sha256": "e57879f886d37f39ee6e101f118b1e36b7d19b82abcc5d14866fa72f64073e32",
+    "seconds": 36.0,
+    "width": 1920,
+    "height": 1080
+  },
+  {
+    "path": "episodes/bob-moonfall-v3/deliver/Preview.mp4",
+    "name": "08-Moonfall-V3-Preview.mp4",
+    "size": 15135916,
+    "sha256": "02cf9c5682b0a0593d35a609921b788828ef01f48c05415f637514658c66b2b7",
+    "seconds": 36.0,
+    "width": 1280,
+    "height": 720
+  },
+  {
+    "path": "episodes/bob-moonfall-v4/deliver/Compare.mp4",
+    "name": "09-Moonfall-V4-Compare.mp4",
+    "size": 26480915,
+    "sha256": "74ebd4282f1a4325033217b43b263198f27c90179f65f13813f5a36d443498e7",
+    "seconds": 32.0,
+    "width": 1088,
+    "height": 1230
+  },
+  {
+    "path": "episodes/bob-moonfall-v4/deliver/Moonfall-12.mp4",
+    "name": "09-Moonfall-V4-Seed12.mp4",
+    "size": 54272856,
+    "sha256": "e85e340d6b32b1ea2464b3464f4e4adfd4ab61e0653f17473b4cff7363b292cc",
+    "seconds": 32.0,
+    "width": 1920,
+    "height": 1080
+  },
+  {
+    "path": "episodes/bob-moonfall-v4/deliver/Moonfall-17.mp4",
+    "name": "09-Moonfall-V4-Seed17.mp4",
+    "size": 51919825,
+    "sha256": "0ef16748a5d9bb3ef80d67a3eeaa461f5e11a2a5ab8d663336da06f1b3aa3846",
+    "seconds": 32.2,
+    "width": 1920,
+    "height": 1080
+  }
+]
