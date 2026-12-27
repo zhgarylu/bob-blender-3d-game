@@ -1,0 +1,15 @@
+{
+  "name": "bob-blender-3d-game",
+  "version": "1.0.0",
+  "private": true,
+  "description": "烬角小队 · Bob + Blender + Three.js",
+  "scripts": {
+    "build": "cd episodes/bob-moonfall-v4 && node src/build.cjs",
+    "test": "cd episodes/bob-moonfall-v4 && node src/verify.mjs"
+  },
+  "dependencies": {
+    "three": "0.187.0",
+    "esbuild": "0.25.12",
+    "playwright-core": "1.44.1"
+  }
+}

@@ -1,0 +1,3 @@
+const esbuild=require(require.resolve('esbuild',{paths:[__dirname,__dirname+'/../../..']})),fs=require('fs')
+const js=esbuild.buildSync({entryPoints:['src/view.js'],bundle:true,minify:true,write:false,nodePaths:[require('path').resolve('../../node_modules')]}).outputFiles[0].text
+fs.writeFileSync('deliver/Emberhorn.html',fs.readFileSync('src/page.html','utf8').replace('<html lang=', '<!--\n'+fs.readFileSync('deliver/Three-LICENSE.txt','utf8')+'\n-->\n<html lang=').replace('GLBHERE',fs.readFileSync('deliver/Emberhorn.glb').toString('base64')).replace('/*APP*/',()=>js.replace(/<\/script/gi,'<\\/script')))

@@ -1,0 +1,16 @@
+leftGrip 0.00020498742094744244 mm
+rightGrip 0.0003665954311151912 mm
+arrowToString 0.00039028885561677147 mm
+cableTip 0.0010902649626203188 mm
+cableLengthDelta 0.0006663873184376001 mm
+stance 4.623107770467716e-06 mm
+foot_l 0 mm
+foot_r 0 mm
+limb_bottom 11.961250055787076 mm
+limb_top 722.0121776825683 mm
+bow 476.88686324611433 mm
+cape 463.5826484890635 mm
+vertToCable_head 20.73030345840927 mm
+vertToCable_forearm_l 19.947624738758872 mm
+31 16 47208 ['Barrage', 'Falcon', 'Idle', 'Run', 'Slip']
+OK

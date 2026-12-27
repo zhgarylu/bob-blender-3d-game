@@ -1,0 +1,17 @@
+TRIS 43000 parts [
+  'head',      'chest',   'hips',
+  'foot_l',    'foot_r',  'thigh_l',
+  'fingers_l', 'thigh_r', 'fingers_r',
+  'shin_l',    'pad_l',   'forearm_l',
+  'shin_r',    'pad_r',   'forearm_r',
+  'ring_l',    'ring_r',  'charm_l',
+  'charm_r',   'tail_l',  'tip_l',
+  'tail_r',    'tip_r',   'knot',
+  'arm_l',     'hand_l',  'arm_r',
+  'hand_r'
+]
+Hunt {"stanceDriftMM":[0.00006,36.25],"heldMM":[0.00067,68],"angleDeg":[0.01434,67],"headProxyGapl":[0.01377,3],"ringHeight":[0.27326,75.75],"footHeight":[0.002,0],"headProxyGapr":[0.2702,64.25],"centers":[0.79917,66.75],"maxStepl":[0.11769,47.5],"maxStepr":[0.15169,65],"ring_l10":0.00032,"ring_r16":0.00021,"ring_l53":0.00028,"ring_r59":0.00021,"bladeToPlane":[0.20667,71.75]}
+Idle {"stanceDriftMM":[0,0],"heldMM":[0.00066,14.75],"angleDeg":[0.00003,58.5],"headProxyGapl":[0.22481,24],"ringHeight":[0.30371,72],"footHeight":[0.002,0],"headProxyGapr":[0.62931,24],"centers":[1.27825,6],"maxStepl":[0.00043,48.25],"maxStepr":[0.00043,48.25]}
+Run {"heldMM":[0.00039,0.25],"angleDeg":[0.00004,16.5],"headProxyGapl":[0.35569,7.5],"ringHeight":[0.42789,6],"footHeight":[0.002,0],"headProxyGapr":[0.35569,16.5],"centers":[1.206,12],"maxStepl":[0.01916,13],"maxStepr":[0.01916,11.25]}
+Shift {"stanceDriftMM":[0.00003,6],"heldMM":[0.00054,11.25],"angleDeg":[0.00575,11.5],"headProxyGapl":[0.23983,0],"ringHeight":[0.27032,3.75],"footHeight":[0.002,0],"headProxyGapr":[0.43991,6.25],"centers":[0.98767,4.75],"maxStepl":[0.07298,7.75],"maxStepr":[0.07489,7.5]}
+Tricut {"stanceDriftMM":[0,0],"heldMM":[0.00043,38.75],"angleDeg":[0.01249,14.25],"headProxyGapl":[0.13894,45.75],"ringHeight":[0.31031,16.75],"footHeight":[0.002,0],"headProxyGapr":[0.10393,4.75],"centers":[1.00537,11.25],"maxStepl":[0.0895,15.75],"maxStepr":[0.16668,30],"ring_r29":0.00027,"ring_r40":0.0003}

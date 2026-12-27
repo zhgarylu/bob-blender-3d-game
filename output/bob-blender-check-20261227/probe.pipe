@@ -1,0 +1,5 @@
+clips("idle","attack")
+rig = skeleton("biped",1,names="humanoid",root=true,hips=(0,0,0.30),spine=(0,0,0.37),chest=(0,0,0.46),neck=(0,0,0.55),head=(0,0,0.60),shoulder_l=(0.06,0,0.52),arm_l=(0.14,0,0.51),forearm_l=(0.25,0,0.42),hand_l=(0.34,-0.01,0.32),fingers_l=(0.38,-0.02,0.30),thigh_l=(0.075,0,0.30),shin_l=(0.075,-0.01,0.18),foot_l=(0.075,0,0.055),toes_l=(0.075,-0.08,0.025),add=[("grip_r",(-0.34,-0.01,0.32),(-0.34,-0.08,0.32),"hand_r","socket")])
+p = cycle(rig,clip)
+test_arm = tube([(-0.14,0,0.51),(-0.20,0,0.46),(-0.23,0,0.44),(-0.25,0,0.42),(-0.27,0,0.40),(-0.30,-0.005,0.36),(-0.34,-0.01,0.32)],0.038,segs=16) | bind(p,["arm_r","forearm_r","hand_r"]) | mat("rubber")
+test_bar = cyl(0.012,0.43,segs=12) | rot(90,0,0) | move(-0.34,-0.15,0.32) | bind(p,"hand_r") | mat("brass")
